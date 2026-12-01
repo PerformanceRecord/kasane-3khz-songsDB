@@ -2,8 +2,8 @@
   "ok": true,
   "source": "gas-sync",
   "syncMode": "regular",
-  "generatedAt": "2026-11-30T04:56:09.886Z",
-  "startedAt": "2026-11-30T04:55:52.689Z",
+  "generatedAt": "2026-12-01T12:49:44.277Z",
+  "startedAt": "2026-12-01T12:49:25.951Z",
   "tabs": [
     "songs",
     "gags"
@@ -14,7 +14,7 @@
   },
   "history": {
     "version": 1,
-    "generatedAt": "2026-11-30T04:56:09.887Z",
+    "generatedAt": "2026-12-01T12:49:44.277Z",
     "sourceMode": "live-archive",
     "sourceRows": 1877,
     "files": 752,
