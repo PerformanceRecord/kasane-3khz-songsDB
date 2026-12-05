@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "songs",
-  "fetchedAt": "2026-12-04T11:55:43.618Z",
+  "fetchedAt": "2026-12-05T05:01:14.078Z",
   "rows": [
     {
       "artist": "EGOIST",
@@ -72,8 +72,8 @@
       "date8": 20261127,
       "rowId": "carpenters|close to you|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=6646s",
       "historyRef": "history/47d87e85e4c3.json",
-      "historyCount": 1,
-      "lastSungAt": 20260418
+      "historyCount": 2,
+      "lastSungAt": 20260424
     },
     {
       "artist": "milet",
@@ -97,7 +97,7 @@
       "rowId": "n-buna|夜明けと蛍 (piano ver.)|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=4014s",
       "historyRef": "history/badbdb2a0882.json",
       "historyCount": 1,
-      "lastSungAt": 20261127
+      "lastSungAt": 20260507
     },
     {
       "artist": "tuki.",
@@ -108,8 +108,8 @@
       "date8": 20261127,
       "rowId": "tuki.|晩餐歌|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=4906s",
       "historyRef": "history/79e52cd634aa.json",
-      "historyCount": 9,
-      "lastSungAt": 20260713
+      "historyCount": 10,
+      "lastSungAt": 20260814
     },
     {
       "artist": "ぐにょ",
@@ -120,8 +120,8 @@
       "date8": 20261127,
       "rowId": "ぐにょ|福寿草|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=2411s",
       "historyRef": "history/73ca3db19244.json",
-      "historyCount": 1,
-      "lastSungAt": 20260424
+      "historyCount": 2,
+      "lastSungAt": 20260507
     },
     {
       "artist": "ポリスピカデリー",
@@ -132,8 +132,8 @@
       "date8": 20261127,
       "rowId": "ポリスピカデリー|boi|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=2130s",
       "historyRef": "history/384d2edd14ec.json",
-      "historyCount": 6,
-      "lastSungAt": 20260220
+      "historyCount": 7,
+      "lastSungAt": 20260622
     },
     {
       "artist": "ヨルシカ",
@@ -168,8 +168,8 @@
       "date8": 20261127,
       "rowId": "宇多田ヒカル|time will tell|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=5913s",
       "historyRef": "history/f92083376ed8.json",
-      "historyCount": 10,
-      "lastSungAt": 20260401
+      "historyCount": 11,
+      "lastSungAt": 20260823
     },
     {
       "artist": "手嶌葵",
@@ -204,8 +204,8 @@
       "date8": 20261127,
       "rowId": "椎名林檎|同じ夜|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=787s",
       "historyRef": "history/592cd2e8699f.json",
-      "historyCount": 3,
-      "lastSungAt": 20260228
+      "historyCount": 4,
+      "lastSungAt": 20260527
     },
     {
       "artist": "羊文学",
@@ -216,8 +216,8 @@
       "date8": 20261127,
       "rowId": "羊文学|くだらない|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=1643s",
       "historyRef": "history/43f2ebbceb6a.json",
-      "historyCount": 5,
-      "lastSungAt": 20260409
+      "historyCount": 6,
+      "lastSungAt": 20260824
     },
     {
       "artist": "DREAMS COME TRUE",

@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "archive",
-  "fetchedAt": "2026-12-04T11:55:51.805Z",
+  "fetchedAt": "2026-12-05T05:01:23.105Z",
   "rows": [
     {
       "artist": "ツミキ",
@@ -16134,6 +16134,16 @@
       "historyKey": "akino|創聖のアクエリオン"
     },
     {
+      "artist": "Carpenters",
+      "title": "Close to you",
+      "kind": "歌枠",
+      "dText": "20260424 【#歌枠 】お昼の歌枠🌟初見さんも大歓迎🌸木曜日だと思ってたら金曜日だった、一日得した【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=6SJQQcplk2M&t=5525s",
+      "date8": 20260424,
+      "rowId": "carpenters|close to you|歌枠|https://www.youtube.com/watch?v=6SJQQcplk2M&t=5525s",
+      "historyKey": "carpenters|close to you"
+    },
+    {
       "artist": "MAISONdes feat.asmi すりぃ",
       "title": "アイワナムチュー",
       "kind": "歌枠",
@@ -16384,6 +16394,16 @@
       "historyKey": "ヨルシカ|ブレーメン"
     },
     {
+      "artist": "n-buna",
+      "title": "夜明けと蛍 (piano ver.)",
+      "kind": "歌枠",
+      "dText": "20260507 【#歌枠 】深夜歌枠🌙ピアノ曲多め🌸【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=qHfhR2_Rc6c&t=3150s",
+      "date8": 20260507,
+      "rowId": "n-buna|夜明けと蛍 (piano ver.)|歌枠|https://www.youtube.com/watch?v=qHfhR2_Rc6c&t=3150s",
+      "historyKey": "n-buna|夜明けと蛍 (piano ver.)"
+    },
+    {
       "artist": "アイナ・ジ・エンド",
       "title": "革命道中 - On The Way",
       "kind": "歌枠",
@@ -16392,6 +16412,16 @@
       "date8": 20260507,
       "rowId": "アイナ・ジ・エンド|革命道中 - on the way|歌枠|https://www.youtube.com/watch?v=qHfhR2_Rc6c&t=443s",
       "historyKey": "アイナ・ジ・エンド|革命道中 - on the way"
+    },
+    {
+      "artist": "ぐにょ",
+      "title": "福寿草",
+      "kind": "歌枠",
+      "dText": "20260507 【#歌枠 】深夜歌枠🌙ピアノ曲多め🌸【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=qHfhR2_Rc6c&t=1952s",
+      "date8": 20260507,
+      "rowId": "ぐにょ|福寿草|歌枠|https://www.youtube.com/watch?v=qHfhR2_Rc6c&t=1952s",
+      "historyKey": "ぐにょ|福寿草"
     },
     {
       "artist": "ジミーサムP",
@@ -17085,6 +17115,16 @@
     },
     {
       "artist": "椎名林檎",
+      "title": "同じ夜",
+      "kind": "歌枠",
+      "dText": "20260527 【#歌枠 】椎名林檎縛り🍎歌枠🍎【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=E02b7QxYr8w&t=5767s",
+      "date8": 20260527,
+      "rowId": "椎名林檎|同じ夜|歌枠|https://www.youtube.com/watch?v=E02b7QxYr8w&t=5767s",
+      "historyKey": "椎名林檎|同じ夜"
+    },
+    {
+      "artist": "椎名林檎",
       "title": "幸福論",
       "kind": "ショート",
       "dText": "20260527 【㊗️28周年】幸福論/椎名林檎 #歌ってみた #椎名林檎 #幸福論 #karaoke #新人vtuber",
@@ -17472,6 +17512,16 @@
       "date8": 20260622,
       "rowId": "サカナクション|『バッハの旋律を夜に聴いたせいです。』|歌枠|https://www.youtube.com/watch?v=B3ICS3xhgB4&t=3772s",
       "historyKey": "サカナクション|『バッハの旋律を夜に聴いたせいです。』"
+    },
+    {
+      "artist": "ポリスピカデリー",
+      "title": "Boi",
+      "kind": "歌枠",
+      "dText": "20260622 【#歌枠 】月曜にチルな歌枠⚛️🌐初見さんROM歓迎🌸花彩音_3kHz【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=B3ICS3xhgB4&t=4194s",
+      "date8": 20260622,
+      "rowId": "ポリスピカデリー|boi|歌枠|https://www.youtube.com/watch?v=B3ICS3xhgB4&t=4194s",
+      "historyKey": "ポリスピカデリー|boi"
     },
     {
       "artist": "夏川りみ",
@@ -18174,6 +18224,16 @@
       "historyKey": "kiki vivi lily|80denier"
     },
     {
+      "artist": "tuki.",
+      "title": "晩餐歌",
+      "kind": "歌枠",
+      "dText": "20260814 【#歌枠 】今週もお疲れ様です🌟元気に歌います⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=AiTSof6Q6hg&t=3878s",
+      "date8": 20260814,
+      "rowId": "tuki.|晩餐歌|歌枠|https://www.youtube.com/watch?v=AiTSof6Q6hg&t=3878s",
+      "historyKey": "tuki.|晩餐歌"
+    },
+    {
       "artist": "ヨルシカ",
       "title": "雨とカプチーノ",
       "kind": "歌枠",
@@ -18285,6 +18345,16 @@
     },
     {
       "artist": "宇多田ヒカル",
+      "title": "time will tell",
+      "kind": "歌枠",
+      "dText": "20260823 【#歌枠 】宇多田ヒカル縛り歌枠⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=i7KnVmYviEo&t=4316s",
+      "date8": 20260823,
+      "rowId": "宇多田ヒカル|time will tell|歌枠|https://www.youtube.com/watch?v=i7KnVmYviEo&t=4316s",
+      "historyKey": "宇多田ヒカル|time will tell"
+    },
+    {
+      "artist": "宇多田ヒカル",
       "title": "蹴っ飛ばせ！",
       "kind": "歌枠",
       "dText": "20260823 【#歌枠 】宇多田ヒカル縛り歌枠⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
@@ -18302,6 +18372,16 @@
       "date8": 20260824,
       "rowId": "wowaka|アンノウンマザーグース|歌枠|https://www.youtube.com/watch?v=9_y5QlSnMSs&t=935s",
       "historyKey": "wowaka|アンノウンマザーグース"
+    },
+    {
+      "artist": "羊文学",
+      "title": "くだらない",
+      "kind": "歌枠",
+      "dText": "20260824 【#歌枠 】月曜の元気な歌枠⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=9_y5QlSnMSs&t=4189s",
+      "date8": 20260824,
+      "rowId": "羊文学|くだらない|歌枠|https://www.youtube.com/watch?v=9_y5QlSnMSs&t=4189s",
+      "historyKey": "羊文学|くだらない"
     },
     {
       "artist": "須田景凪",
@@ -18774,6 +18854,6 @@
       "historyKey": "yoasobi|夜に駆ける"
     }
   ],
-  "total": 1877,
-  "matched": 1877
+  "total": 1885,
+  "matched": 1885
 }
