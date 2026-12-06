@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "archive",
-  "fetchedAt": "2026-12-05T05:01:23.105Z",
+  "fetchedAt": "2026-12-06T04:42:30.535Z",
   "rows": [
     {
       "artist": "ツミキ",
@@ -18584,6 +18584,26 @@
       "historyKey": "ヨルシカ|ただ君に晴れ"
     },
     {
+      "artist": "手嶌葵",
+      "title": "明日への手紙",
+      "kind": "歌枠",
+      "dText": "20260923 【#歌枠 】“高低差” 歌枠⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#vtuber #ボイトレ 】",
+      "dUrl": "https://www.youtube.com/watch?v=74nrDbTNr9w&t=5002s",
+      "date8": 20260923,
+      "rowId": "手嶌葵|明日への手紙|歌枠|https://www.youtube.com/watch?v=74nrDbTNr9w&t=5002s",
+      "historyKey": "手嶌葵|明日への手紙"
+    },
+    {
+      "artist": "絢香",
+      "title": "三日月",
+      "kind": "歌枠",
+      "dText": "20260923 【#歌枠 】“高低差” 歌枠⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#vtuber #ボイトレ 】",
+      "dUrl": "https://www.youtube.com/watch?v=74nrDbTNr9w&t=4160s",
+      "date8": 20260923,
+      "rowId": "絢香|三日月|歌枠|https://www.youtube.com/watch?v=74nrDbTNr9w&t=4160s",
+      "historyKey": "絢香|三日月"
+    },
+    {
       "artist": "Aqu3ra",
       "title": "チョコレートミルク",
       "kind": "歌枠",
@@ -18664,6 +18684,16 @@
       "historyKey": "kiki vivi lily|80denier"
     },
     {
+      "artist": "millennium parade × Belle",
+      "title": "U",
+      "kind": "歌枠",
+      "dText": "20260927 【#おもやいっか私欲歌謡祭2026 】お誕生日おめでとう！みんなでお祝いしよう⚛️🌐🌸花彩音_3kHz【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=XFT0gM3ZcH0&t=666s",
+      "date8": 20260927,
+      "rowId": "millennium parade × belle|u|歌枠|https://www.youtube.com/watch?v=XFT0gM3ZcH0&t=666s",
+      "historyKey": "millennium parade × belle|u"
+    },
+    {
       "artist": "9Lana",
       "title": "DYNA MIND",
       "kind": "ショート",
@@ -18714,6 +18744,16 @@
       "historyKey": "deco*27|洗脳"
     },
     {
+      "artist": "椎名林檎",
+      "title": "すべりだい",
+      "kind": "歌枠",
+      "dText": "20261007 【#歌枠 】平日の夜にゆっくり聴いてね⚛️🌐🌸花彩音_3kHz【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=XHBdDIuTiMs&t=3465s",
+      "date8": 20261007,
+      "rowId": "椎名林檎|すべりだい|歌枠|https://www.youtube.com/watch?v=XHBdDIuTiMs&t=3465s",
+      "historyKey": "椎名林檎|すべりだい"
+    },
+    {
       "artist": "millennium parade × Belle",
       "title": "U",
       "kind": "ショート",
@@ -18722,6 +18762,16 @@
       "date8": 20261009,
       "rowId": "millennium parade × belle|u|ショート|https://www.youtube.com/watch?v=S-qbS4UViFk",
       "historyKey": "millennium parade × belle|u"
+    },
+    {
+      "artist": "Ado",
+      "title": "唱",
+      "kind": "歌枠",
+      "dText": "20261014 【縦型】歌枠・タイトルが長い曲を歌います #vtuber #shorts",
+      "dUrl": "https://www.youtube.com/watch?v=3PNbk43tC3M&t=4483s",
+      "date8": 20261014,
+      "rowId": "ado|唱|歌枠|https://www.youtube.com/watch?v=3PNbk43tC3M&t=4483s",
+      "historyKey": "ado|唱"
     },
     {
       "artist": "YEN TOWN BAND",
@@ -18784,6 +18834,36 @@
       "historyKey": "creepy nuts|オトノケ"
     },
     {
+      "artist": "ヨルシカ",
+      "title": "心に穴が空いた",
+      "kind": "歌枠",
+      "dText": "20261023 【縦型】歌枠🌟今週もおつかれさま！元気な歌を歌います【#vtuber #shorts 】",
+      "dUrl": "https://www.youtube.com/watch?v=GEQQpsdZZUM&t=5476s",
+      "date8": 20261023,
+      "rowId": "ヨルシカ|心に穴が空いた|歌枠|https://www.youtube.com/watch?v=GEQQpsdZZUM&t=5476s",
+      "historyKey": "ヨルシカ|心に穴が空いた"
+    },
+    {
+      "artist": "9Lana",
+      "title": "DYNA MIND",
+      "kind": "歌枠",
+      "dText": "20261030 【#歌枠 】🎃ハロウィン 歌枠⚛️🌐🌸花彩音_3kHz【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=udngsXCIHpQ&t=4580s",
+      "date8": 20261030,
+      "rowId": "9lana|dyna mind|歌枠|https://www.youtube.com/watch?v=udngsXCIHpQ&t=4580s",
+      "historyKey": "9lana|dyna mind"
+    },
+    {
+      "artist": "Ado",
+      "title": "踊 (Bon-Odo Remix)",
+      "kind": "歌枠",
+      "dText": "20261030 【#歌枠 】🎃ハロウィン 歌枠⚛️🌐🌸花彩音_3kHz【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=udngsXCIHpQ&t=828s",
+      "date8": 20261030,
+      "rowId": "ado|踊 (bon-odo remix)|歌枠|https://www.youtube.com/watch?v=udngsXCIHpQ&t=828s",
+      "historyKey": "ado|踊 (bon-odo remix)"
+    },
+    {
       "artist": "星街すいせい",
       "title": "ビビデバ",
       "kind": "歌枠",
@@ -18792,6 +18872,16 @@
       "date8": 20261030,
       "rowId": "星街すいせい|ビビデバ|歌枠|https://www.youtube.com/watch?v=udngsXCIHpQ&t=1874s",
       "historyKey": "星街すいせい|ビビデバ"
+    },
+    {
+      "artist": "椎名林檎",
+      "title": "罪と罰",
+      "kind": "歌枠",
+      "dText": "20261030 【#歌枠 】🎃ハロウィン 歌枠⚛️🌐🌸花彩音_3kHz【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=udngsXCIHpQ&t=2695s",
+      "date8": 20261030,
+      "rowId": "椎名林檎|罪と罰|歌枠|https://www.youtube.com/watch?v=udngsXCIHpQ&t=2695s",
+      "historyKey": "椎名林檎|罪と罰"
     },
     {
       "artist": "Giga",
@@ -18834,6 +18924,26 @@
       "historyKey": "egoist|咲かせや咲かせ"
     },
     {
+      "artist": "ヨルシカ",
+      "title": "左右盲",
+      "kind": "歌枠",
+      "dText": "20261109 【#歌枠 】今日もおつかれさま🌸平日の癒し歌枠⚛️🌐花彩音_3kHz【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=7AXhQBuJzI0&t=865s",
+      "date8": 20261109,
+      "rowId": "ヨルシカ|左右盲|歌枠|https://www.youtube.com/watch?v=7AXhQBuJzI0&t=865s",
+      "historyKey": "ヨルシカ|左右盲"
+    },
+    {
+      "artist": "YOASOBI",
+      "title": "祝福",
+      "kind": "ショート",
+      "dText": "20261111 祝福 / YOASOBI #歌ってみた #shorts",
+      "dUrl": "https://www.youtube.com/watch?v=A5GTouLAlk4",
+      "date8": 20261111,
+      "rowId": "yoasobi|祝福|ショート|https://www.youtube.com/watch?v=A5GTouLAlk4",
+      "historyKey": "yoasobi|祝福"
+    },
+    {
       "artist": "milet",
       "title": "us",
       "kind": "ショート",
@@ -18852,8 +18962,18 @@
       "date8": 20261113,
       "rowId": "yoasobi|夜に駆ける|歌枠|https://www.youtube.com/watch?v=R7SzAO8cJZ0&t=376s",
       "historyKey": "yoasobi|夜に駆ける"
+    },
+    {
+      "artist": "Aimer",
+      "title": "カタオモイ",
+      "kind": "歌枠",
+      "dText": "20261116 【#歌枠 】恋愛ソング歌枠🩷今週は歌枠リレーがあるよ♪⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=kp8dNrlV8P0&t=4531s",
+      "date8": 20261116,
+      "rowId": "aimer|カタオモイ|歌枠|https://www.youtube.com/watch?v=kp8dNrlV8P0&t=4531s",
+      "historyKey": "aimer|カタオモイ"
     }
   ],
-  "total": 1885,
-  "matched": 1885
+  "total": 1897,
+  "matched": 1897
 }

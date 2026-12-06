@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "songs",
-  "fetchedAt": "2026-12-05T05:01:14.078Z",
+  "fetchedAt": "2026-12-06T04:42:22.926Z",
   "rows": [
     {
       "artist": "EGOIST",
@@ -60,8 +60,8 @@
       "date8": 20261127,
       "rowId": "aimer|カタオモイ|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=3238s",
       "historyRef": "history/ac6255438721.json",
-      "historyCount": 2,
-      "lastSungAt": 20261104
+      "historyCount": 3,
+      "lastSungAt": 20261116
     },
     {
       "artist": "Carpenters",
@@ -145,7 +145,7 @@
       "rowId": "ヨルシカ|左右盲|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=5204s",
       "historyRef": "history/342f2e140303.json",
       "historyCount": 1,
-      "lastSungAt": 20261127
+      "lastSungAt": 20261109
     },
     {
       "artist": "絢香",
@@ -156,8 +156,8 @@
       "date8": 20261127,
       "rowId": "絢香|三日月|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=338s",
       "historyRef": "history/20158ba85e2c.json",
-      "historyCount": 4,
-      "lastSungAt": 20260622
+      "historyCount": 5,
+      "lastSungAt": 20260923
     },
     {
       "artist": "宇多田ヒカル",
@@ -180,8 +180,8 @@
       "date8": 20261127,
       "rowId": "手嶌葵|明日への手紙|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=3576s",
       "historyRef": "history/9181eebb8502.json",
-      "historyCount": 3,
-      "lastSungAt": 20260616
+      "historyCount": 4,
+      "lastSungAt": 20260923
     },
     {
       "artist": "相対性理論",
@@ -240,8 +240,8 @@
       "date8": 20261121,
       "rowId": "9lana|dyna mind|歌枠|https://www.youtube.com/watch?v=irX9v97WocY&t=244s",
       "historyRef": "history/95576d011aab.json",
-      "historyCount": 2,
-      "lastSungAt": 20261007
+      "historyCount": 3,
+      "lastSungAt": 20261030
     },
     {
       "artist": "Ado",
@@ -252,7 +252,7 @@
       "date8": 20261121,
       "rowId": "ado|踊 (bon-odo remix)|歌枠|https://www.youtube.com/watch?v=irX9v97WocY&t=70s",
       "historyRef": "history/5196092ae7f1.json",
-      "historyCount": 1,
+      "historyCount": 2,
       "lastSungAt": 20261104
     },
     {
@@ -265,7 +265,7 @@
       "rowId": "yoasobi|祝福|歌枠|https://www.youtube.com/watch?v=irX9v97WocY&t=669s",
       "historyRef": "history/82595a350ead.json",
       "historyCount": 1,
-      "lastSungAt": 20261121
+      "lastSungAt": 20261111
     },
     {
       "artist": "レキシ",
@@ -300,8 +300,8 @@
       "date8": 20261120,
       "rowId": "ado|唱|歌枠|https://www.youtube.com/watch?v=SvquzUuUwHc&t=1478s",
       "historyRef": "history/3840fde9ee63.json",
-      "historyCount": 23,
-      "lastSungAt": 20260923
+      "historyCount": 24,
+      "lastSungAt": 20261014
     },
     {
       "artist": "millennium parade × Belle",
@@ -312,7 +312,7 @@
       "date8": 20261120,
       "rowId": "millennium parade × belle|u|歌枠|https://www.youtube.com/watch?v=SvquzUuUwHc&t=2659s",
       "historyRef": "history/e9e6eac207af.json",
-      "historyCount": 4,
+      "historyCount": 5,
       "lastSungAt": 20261009
     },
     {
@@ -348,8 +348,8 @@
       "date8": 20261120,
       "rowId": "ヨルシカ|心に穴が空いた|歌枠|https://www.youtube.com/watch?v=SvquzUuUwHc&t=2126s",
       "historyRef": "history/f9bf75b8d4a7.json",
-      "historyCount": 9,
-      "lastSungAt": 20260713
+      "historyCount": 10,
+      "lastSungAt": 20261023
     },
     {
       "artist": "松浦亜弥",
@@ -372,8 +372,8 @@
       "date8": 20261120,
       "rowId": "椎名林檎|すべりだい|歌枠|https://www.youtube.com/watch?v=SvquzUuUwHc&t=1825s",
       "historyRef": "history/dba8f255a24b.json",
-      "historyCount": 7,
-      "lastSungAt": 20260523
+      "historyCount": 8,
+      "lastSungAt": 20261007
     },
     {
       "artist": "椎名林檎",
@@ -384,8 +384,8 @@
       "date8": 20261120,
       "rowId": "椎名林檎|罪と罰|歌枠|https://www.youtube.com/watch?v=SvquzUuUwHc&t=3826s",
       "historyRef": "history/192015a2d311.json",
-      "historyCount": 10,
-      "lastSungAt": 20260522
+      "historyCount": 11,
+      "lastSungAt": 20261030
     },
     {
       "artist": "くじら",
