@@ -2,8 +2,8 @@
   "ok": true,
   "source": "gas-sync",
   "syncMode": "regular",
-  "generatedAt": "2026-12-08T08:55:17.969Z",
-  "startedAt": "2026-12-08T08:54:50.063Z",
+  "generatedAt": "2026-12-09T08:22:52.170Z",
+  "startedAt": "2026-12-09T08:22:34.861Z",
   "tabs": [
     "songs",
     "gags"
@@ -14,11 +14,11 @@
   },
   "history": {
     "version": 1,
-    "generatedAt": "2026-12-08T08:55:17.969Z",
+    "generatedAt": "2026-12-09T08:22:52.170Z",
     "sourceMode": "live-archive",
-    "sourceRows": 1897,
+    "sourceRows": 1926,
     "files": 763,
-    "multiEntryFiles": 340,
+    "multiEntryFiles": 343,
     "skipped": false
   }
 }

@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "songs",
-  "fetchedAt": "2026-12-08T08:54:58.959Z",
+  "fetchedAt": "2026-12-09T08:22:44.165Z",
   "rows": [
     {
       "artist": "EGOIST",
@@ -108,7 +108,7 @@
       "date8": 20261127,
       "rowId": "tuki.|晩餐歌|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=4906s",
       "historyRef": "history/79e52cd634aa.json",
-      "historyCount": 10,
+      "historyCount": 11,
       "lastSungAt": 20260814
     },
     {
@@ -193,7 +193,7 @@
       "rowId": "相対性理論|小学館|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=1165s",
       "historyRef": "history/a5d619edd16a.json",
       "historyCount": 1,
-      "lastSungAt": 20261127
+      "lastSungAt": 20251218
     },
     {
       "artist": "椎名林檎",
@@ -204,7 +204,7 @@
       "date8": 20261127,
       "rowId": "椎名林檎|同じ夜|歌枠|https://www.youtube.com/watch?v=DeABggxfsqg&t=787s",
       "historyRef": "history/592cd2e8699f.json",
-      "historyCount": 4,
+      "historyCount": 5,
       "lastSungAt": 20260527
     },
     {
@@ -324,8 +324,8 @@
       "date8": 20261120,
       "rowId": "miwa|ヒカリへ|歌枠|https://www.youtube.com/watch?v=SvquzUuUwHc&t=2962s",
       "historyRef": "history/04c72283add3.json",
-      "historyCount": 4,
-      "lastSungAt": 20251006
+      "historyCount": 5,
+      "lastSungAt": 20251219
     },
     {
       "artist": "ずっと真夜中でいいのに。",
@@ -540,7 +540,7 @@
       "date8": 20261116,
       "rowId": "すりぃ|ラヴィ|歌枠|https://www.youtube.com/watch?v=kp8dNrlV8P0&t=6000s",
       "historyRef": "history/3a92867b0ee3.json",
-      "historyCount": 8,
+      "historyCount": 9,
       "lastSungAt": 20260228
     },
     {
@@ -648,7 +648,7 @@
       "date8": 20261113,
       "rowId": "giga×kira|getcha!|歌枠|https://www.youtube.com/watch?v=R7SzAO8cJZ0&t=1998s",
       "historyRef": "history/aacb0fb54b9a.json",
-      "historyCount": 5,
+      "historyCount": 6,
       "lastSungAt": 20251218
     },
     {
@@ -936,7 +936,7 @@
       "date8": 20261109,
       "rowId": "内緒のピアス|プロポーズ|歌枠|https://www.youtube.com/watch?v=7AXhQBuJzI0&t=6898s",
       "historyRef": "history/e3d66e85765f.json",
-      "historyCount": 13,
+      "historyCount": 14,
       "lastSungAt": 20260413
     },
     {
@@ -1008,7 +1008,7 @@
       "date8": 20261104,
       "rowId": "milet|inside you|歌枠|https://www.youtube.com/watch?v=jolZZ82itQM&t=2045s",
       "historyRef": "history/61055ec546c3.json",
-      "historyCount": 7,
+      "historyCount": 8,
       "lastSungAt": 20260907
     },
     {
@@ -1068,7 +1068,7 @@
       "date8": 20261104,
       "rowId": "ヨルシカ|ノーチラス|歌枠|https://www.youtube.com/watch?v=jolZZ82itQM&t=5617s",
       "historyRef": "history/e38859b9c2ae.json",
-      "historyCount": 7,
+      "historyCount": 8,
       "lastSungAt": 20260511
     },
     {
@@ -1656,7 +1656,7 @@
       "date8": 20261014,
       "rowId": "midnight grand orchestra|midnight mission|歌枠|https://www.youtube.com/watch?v=3PNbk43tC3M&t=4818s",
       "historyRef": "history/5579f7d974a8.json",
-      "historyCount": 9,
+      "historyCount": 10,
       "lastSungAt": 20260610
     },
     {
@@ -1956,7 +1956,7 @@
       "date8": 20261007,
       "rowId": "椎名林檎|丸ノ内サディスティック|歌枠|https://www.youtube.com/watch?v=XHBdDIuTiMs&t=2739s",
       "historyRef": "history/58b7e105e940.json",
-      "historyCount": 13,
+      "historyCount": 14,
       "lastSungAt": 20260424
     },
     {
@@ -1980,7 +1980,7 @@
       "date8": 20261007,
       "rowId": "電ポルp|独りんぼエンヴィー|歌枠|https://www.youtube.com/watch?v=XHBdDIuTiMs&t=583s",
       "historyRef": "history/4b8823483f7c.json",
-      "historyCount": 9,
+      "historyCount": 10,
       "lastSungAt": 20260225
     },
     {
@@ -2832,7 +2832,7 @@
       "date8": 20260906,
       "rowId": "aiko|花火|歌枠|https://www.youtube.com/watch?v=ZwKq7XClNyk&t=2904s",
       "historyRef": "history/6c3671efd44e.json",
-      "historyCount": 5,
+      "historyCount": 6,
       "lastSungAt": 20260807
     },
     {
@@ -3036,7 +3036,7 @@
       "date8": 20260824,
       "rowId": "supercell|ワールドイズマイン|歌枠|https://www.youtube.com/watch?v=9_y5QlSnMSs&t=1327s",
       "historyRef": "history/299ff70d1aa0.json",
-      "historyCount": 4,
+      "historyCount": 5,
       "lastSungAt": 20260513
     },
     {
@@ -3048,7 +3048,7 @@
       "date8": 20260824,
       "rowId": "yui|che.r.ry|歌枠|https://www.youtube.com/watch?v=9_y5QlSnMSs&t=6029s",
       "historyRef": "history/a832336b12f4.json",
-      "historyCount": 4,
+      "historyCount": 5,
       "lastSungAt": 20260413
     },
     {
@@ -3408,7 +3408,7 @@
       "date8": 20260817,
       "rowId": "honeyworks|可愛くてごめん|歌枠|https://www.youtube.com/watch?v=cVzXs_wJjd8&t=1184s",
       "historyRef": "history/bc609455909a.json",
-      "historyCount": 4,
+      "historyCount": 5,
       "lastSungAt": 20251219
     },
     {
@@ -3432,7 +3432,7 @@
       "date8": 20260817,
       "rowId": "junky|メランコリック|歌枠|https://www.youtube.com/watch?v=cVzXs_wJjd8&t=4718s",
       "historyRef": "history/ab2666bc6851.json",
-      "historyCount": 1,
+      "historyCount": 2,
       "lastSungAt": 20251219
     },
     {
@@ -4272,7 +4272,7 @@
       "date8": 20260713,
       "rowId": "aiko|カブトムシ|歌枠|https://www.youtube.com/watch?v=vpLO3OcLw7g&t=4259s",
       "historyRef": "history/8ca883f29b05.json",
-      "historyCount": 13,
+      "historyCount": 14,
       "lastSungAt": 20260128
     },
     {
@@ -4824,7 +4824,7 @@
       "date8": 20260610,
       "rowId": "ヨルシカ|八月、某、月明かり|歌枠|https://www.youtube.com/watch?v=QXZMPywkYG8&t=1092s",
       "historyRef": "history/08c0d53f94b9.json",
-      "historyCount": 4,
+      "historyCount": 5,
       "lastSungAt": 20251218
     },
     {
@@ -5136,7 +5136,7 @@
       "date8": 20260521,
       "rowId": "水曜日のカンパネラ|エジソン|歌枠|https://www.youtube.com/watch?v=5UeDjTz3-08&t=471s",
       "historyRef": "history/354fe2038f24.json",
-      "historyCount": 2,
+      "historyCount": 3,
       "lastSungAt": 20260521
     },
     {
@@ -5148,7 +5148,7 @@
       "date8": 20260521,
       "rowId": "椎名林檎|闇に降る雨|歌枠|https://www.youtube.com/watch?v=5UeDjTz3-08&t=4565s",
       "historyRef": "history/d8447c5fcfc8.json",
-      "historyCount": 4,
+      "historyCount": 5,
       "lastSungAt": 20260521
     },
     {
@@ -5280,7 +5280,7 @@
       "date8": 20260516,
       "rowId": "ナナホシ管弦楽団|抜錨|歌枠|https://www.youtube.com/watch?v=uqZQlbE6Xyo&t=4668s",
       "historyRef": "history/5fefbaf551f4.json",
-      "historyCount": 13,
+      "historyCount": 14,
       "lastSungAt": 20251230
     },
     {
@@ -5304,7 +5304,7 @@
       "date8": 20260516,
       "rowId": "椎名林檎|ギブス|歌枠|https://www.youtube.com/watch?v=uqZQlbE6Xyo&t=2039s",
       "historyRef": "history/0a70d88d2188.json",
-      "historyCount": 5,
+      "historyCount": 6,
       "lastSungAt": 20260520
     },
     {
@@ -5592,7 +5592,7 @@
       "date8": 20260511,
       "rowId": "椎名林檎|虚言症|歌枠|https://www.youtube.com/watch?v=EKYW8P4H3J8&t=1406s",
       "historyRef": "history/16482c897784.json",
-      "historyCount": 3,
+      "historyCount": 4,
       "lastSungAt": 20251218
     },
     {
@@ -5760,7 +5760,7 @@
       "date8": 20260429,
       "rowId": "水曜日のカンパネラ|ウォーアイニー|歌枠|https://www.youtube.com/watch?v=4tO8JAr_qJM&t=2652s",
       "historyRef": "history/b2f94832db1c.json",
-      "historyCount": 4,
+      "historyCount": 5,
       "lastSungAt": 20260323
     },
     {
@@ -6444,7 +6444,7 @@
       "date8": 20260323,
       "rowId": "deco*27|ヒバナ|歌枠|https://www.youtube.com/watch?v=1FHmyXt_fec&t=2724s",
       "historyRef": "history/9dc4523b8578.json",
-      "historyCount": 10,
+      "historyCount": 11,
       "lastSungAt": 20260116
     },
     {
@@ -6468,7 +6468,7 @@
       "date8": 20260323,
       "rowId": "honeyworks|可愛くなりたい|歌枠|https://www.youtube.com/watch?v=1FHmyXt_fec&t=4140s",
       "historyRef": "history/7aa3538d3b9f.json",
-      "historyCount": 6,
+      "historyCount": 7,
       "lastSungAt": 20251229
     },
     {
@@ -7020,7 +7020,7 @@
       "date8": 20260128,
       "rowId": "official髭男dism|pretender|歌枠|https://www.youtube.com/watch?v=WkFeXvBGFgk&t=689s",
       "historyRef": "history/4fb429ee9f56.json",
-      "historyCount": 1,
+      "historyCount": 2,
       "lastSungAt": 20251219
     },
     {
@@ -7044,7 +7044,7 @@
       "date8": 20260128,
       "rowId": "相対性理論|(恋は)百年戦争|歌枠|https://www.youtube.com/watch?v=WkFeXvBGFgk&t=8026s",
       "historyRef": "history/2fde7b0e1fb9.json",
-      "historyCount": 1,
+      "historyCount": 2,
       "lastSungAt": 20251218
     },
     {

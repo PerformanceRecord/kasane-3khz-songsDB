@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "archive",
-  "fetchedAt": "2026-12-08T08:55:17.856Z",
+  "fetchedAt": "2026-12-09T08:22:52.008Z",
   "rows": [
     {
       "artist": "ツミキ",
@@ -11717,11 +11717,31 @@
       "artist": "aiko",
       "title": "カブトムシ",
       "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=5185s",
+      "date8": 20251218,
+      "rowId": "aiko|カブトムシ|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=5185s",
+      "historyKey": "aiko|カブトムシ"
+    },
+    {
+      "artist": "aiko",
+      "title": "カブトムシ",
+      "kind": "歌枠",
       "dText": "20251218 【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=Lm7BJxovoI8&t=5185s",
       "date8": 20251218,
       "rowId": "aiko|カブトムシ|歌枠|https://www.youtube.com/watch?v=Lm7BJxovoI8&t=5185s",
       "historyKey": "aiko|カブトムシ"
+    },
+    {
+      "artist": "aiko",
+      "title": "花火",
+      "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=4838s",
+      "date8": 20251218,
+      "rowId": "aiko|花火|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=4838s",
+      "historyKey": "aiko|花火"
     },
     {
       "artist": "aiko",
@@ -11737,11 +11757,31 @@
       "artist": "Giga×KIRA",
       "title": "GETCHA!",
       "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=4396s",
+      "date8": 20251218,
+      "rowId": "giga×kira|getcha!|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=4396s",
+      "historyKey": "giga×kira|getcha!"
+    },
+    {
+      "artist": "Giga×KIRA",
+      "title": "GETCHA!",
+      "kind": "歌枠",
       "dText": "20251218 【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=Lm7BJxovoI8&t=4396s",
       "date8": 20251218,
       "rowId": "giga×kira|getcha!|歌枠|https://www.youtube.com/watch?v=Lm7BJxovoI8&t=4396s",
       "historyKey": "giga×kira|getcha!"
+    },
+    {
+      "artist": "Midnight Grand Orchestra",
+      "title": "Midnight Mission",
+      "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=5620s",
+      "date8": 20251218,
+      "rowId": "midnight grand orchestra|midnight mission|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=5620s",
+      "historyKey": "midnight grand orchestra|midnight mission"
     },
     {
       "artist": "Midnight Grand Orchestra",
@@ -11757,11 +11797,31 @@
       "artist": "milet",
       "title": "inside you",
       "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=5943s",
+      "date8": 20251218,
+      "rowId": "milet|inside you|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=5943s",
+      "historyKey": "milet|inside you"
+    },
+    {
+      "artist": "milet",
+      "title": "inside you",
+      "kind": "歌枠",
       "dText": "20251218 【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=Lm7BJxovoI8&t=5943s",
       "date8": 20251218,
       "rowId": "milet|inside you|歌枠|https://www.youtube.com/watch?v=Lm7BJxovoI8&t=5943s",
       "historyKey": "milet|inside you"
+    },
+    {
+      "artist": "ナナホシ管弦楽団",
+      "title": "抜錨",
+      "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=6271s",
+      "date8": 20251218,
+      "rowId": "ナナホシ管弦楽団|抜錨|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=6271s",
+      "historyKey": "ナナホシ管弦楽団|抜錨"
     },
     {
       "artist": "ナナホシ管弦楽団",
@@ -11777,11 +11837,31 @@
       "artist": "ヨルシカ",
       "title": "ノーチラス",
       "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=3306s",
+      "date8": 20251218,
+      "rowId": "ヨルシカ|ノーチラス|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=3306s",
+      "historyKey": "ヨルシカ|ノーチラス"
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "ノーチラス",
+      "kind": "歌枠",
       "dText": "20251218 【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=Lm7BJxovoI8&t=3306s",
       "date8": 20251218,
       "rowId": "ヨルシカ|ノーチラス|歌枠|https://www.youtube.com/watch?v=Lm7BJxovoI8&t=3306s",
       "historyKey": "ヨルシカ|ノーチラス"
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "八月、某、月明かり",
+      "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=3813s",
+      "date8": 20251218,
+      "rowId": "ヨルシカ|八月、某、月明かり|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=3813s",
+      "historyKey": "ヨルシカ|八月、某、月明かり"
     },
     {
       "artist": "ヨルシカ",
@@ -11807,11 +11887,31 @@
       "artist": "椎名林檎",
       "title": "丸ノ内サディスティック",
       "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=1710s",
+      "date8": 20251218,
+      "rowId": "椎名林檎|丸ノ内サディスティック|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=1710s",
+      "historyKey": "椎名林檎|丸ノ内サディスティック"
+    },
+    {
+      "artist": "椎名林檎",
+      "title": "丸ノ内サディスティック",
+      "kind": "歌枠",
       "dText": "20251218 【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=Lm7BJxovoI8&t=1710s",
       "date8": 20251218,
       "rowId": "椎名林檎|丸ノ内サディスティック|歌枠|https://www.youtube.com/watch?v=Lm7BJxovoI8&t=1710s",
       "historyKey": "椎名林檎|丸ノ内サディスティック"
+    },
+    {
+      "artist": "椎名林檎",
+      "title": "同じ夜",
+      "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=2856s",
+      "date8": 20251218,
+      "rowId": "椎名林檎|同じ夜|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=2856s",
+      "historyKey": "椎名林檎|同じ夜"
     },
     {
       "artist": "椎名林檎",
@@ -11827,11 +11927,31 @@
       "artist": "椎名林檎",
       "title": "虚言症",
       "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=2383s",
+      "date8": 20251218,
+      "rowId": "椎名林檎|虚言症|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=2383s",
+      "historyKey": "椎名林檎|虚言症"
+    },
+    {
+      "artist": "椎名林檎",
+      "title": "虚言症",
+      "kind": "歌枠",
       "dText": "20251218 【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=Lm7BJxovoI8&t=2383s",
       "date8": 20251218,
       "rowId": "椎名林檎|虚言症|歌枠|https://www.youtube.com/watch?v=Lm7BJxovoI8&t=2383s",
       "historyKey": "椎名林檎|虚言症"
+    },
+    {
+      "artist": "椎名林檎",
+      "title": "闇に降る雨",
+      "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=2080s",
+      "date8": 20251218,
+      "rowId": "椎名林檎|闇に降る雨|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=2080s",
+      "historyKey": "椎名林檎|闇に降る雨"
     },
     {
       "artist": "椎名林檎",
@@ -11847,11 +11967,31 @@
       "artist": "水曜日のカンパネラ",
       "title": "ウォーアイニー",
       "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=1329s",
+      "date8": 20251218,
+      "rowId": "水曜日のカンパネラ|ウォーアイニー|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=1329s",
+      "historyKey": "水曜日のカンパネラ|ウォーアイニー"
+    },
+    {
+      "artist": "水曜日のカンパネラ",
+      "title": "ウォーアイニー",
+      "kind": "歌枠",
       "dText": "20251218 【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=Lm7BJxovoI8&t=1329s",
       "date8": 20251218,
       "rowId": "水曜日のカンパネラ|ウォーアイニー|歌枠|https://www.youtube.com/watch?v=Lm7BJxovoI8&t=1329s",
       "historyKey": "水曜日のカンパネラ|ウォーアイニー"
+    },
+    {
+      "artist": "水曜日のカンパネラ",
+      "title": "エジソン",
+      "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=1052s",
+      "date8": 20251218,
+      "rowId": "水曜日のカンパネラ|エジソン|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=1052s",
+      "historyKey": "水曜日のカンパネラ|エジソン"
     },
     {
       "artist": "水曜日のカンパネラ",
@@ -11867,11 +12007,31 @@
       "artist": "相対性理論",
       "title": "(恋は)百年戦争",
       "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=429s",
+      "date8": 20251218,
+      "rowId": "相対性理論|(恋は)百年戦争|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=429s",
+      "historyKey": "相対性理論|(恋は)百年戦争"
+    },
+    {
+      "artist": "相対性理論",
+      "title": "(恋は)百年戦争",
+      "kind": "歌枠",
       "dText": "20251218 【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=Lm7BJxovoI8&t=429s",
       "date8": 20251218,
       "rowId": "相対性理論|(恋は)百年戦争|歌枠|https://www.youtube.com/watch?v=Lm7BJxovoI8&t=429s",
       "historyKey": "相対性理論|(恋は)百年戦争"
+    },
+    {
+      "artist": "相対性理論",
+      "title": "小学館",
+      "kind": "歌枠",
+      "dText": "20251218【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=-XhzoQSSkfo&t=735s",
+      "date8": 20251218,
+      "rowId": "相対性理論|小学館|歌枠|https://www.youtube.com/watch?v=-XhzoQSSkfo&t=735s",
+      "historyKey": "相対性理論|小学館"
     },
     {
       "artist": "DECO*27",
@@ -11881,6 +12041,16 @@
       "dUrl": "https://www.youtube.com/watch?v=j0UtOEI-3e4&t=615s",
       "date8": 20251219,
       "rowId": "deco*27|ヒバナ|歌枠|https://www.youtube.com/watch?v=j0UtOEI-3e4&t=615s",
+      "historyKey": "deco*27|ヒバナ"
+    },
+    {
+      "artist": "DECO*27",
+      "title": "ヒバナ",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=615s",
+      "date8": 20251219,
+      "rowId": "deco*27|ヒバナ|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=615s",
       "historyKey": "deco*27|ヒバナ"
     },
     {
@@ -11895,12 +12065,32 @@
     },
     {
       "artist": "HoneyWorks",
+      "title": "可愛くてごめん",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=5850s",
+      "date8": 20251219,
+      "rowId": "honeyworks|可愛くてごめん|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=5850s",
+      "historyKey": "honeyworks|可愛くてごめん"
+    },
+    {
+      "artist": "HoneyWorks",
       "title": "可愛くなりたい",
       "kind": "歌枠",
       "dText": "20251219 【#歌枠 昼の部】歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=j0UtOEI-3e4&t=4957s",
       "date8": 20251219,
       "rowId": "honeyworks|可愛くなりたい|歌枠|https://www.youtube.com/watch?v=j0UtOEI-3e4&t=4957s",
+      "historyKey": "honeyworks|可愛くなりたい"
+    },
+    {
+      "artist": "HoneyWorks",
+      "title": "可愛くなりたい",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=4957s",
+      "date8": 20251219,
+      "rowId": "honeyworks|可愛くなりたい|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=4957s",
       "historyKey": "honeyworks|可愛くなりたい"
     },
     {
@@ -11914,6 +12104,26 @@
       "historyKey": "junky|メランコリック"
     },
     {
+      "artist": "Junky",
+      "title": "メランコリック",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=6240s",
+      "date8": 20251219,
+      "rowId": "junky|メランコリック|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=6240s",
+      "historyKey": "junky|メランコリック"
+    },
+    {
+      "artist": "Miwa",
+      "title": "ヒカリへ",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=2425s",
+      "date8": 20251219,
+      "rowId": "miwa|ヒカリへ|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=2425s",
+      "historyKey": "miwa|ヒカリへ"
+    },
+    {
       "artist": "Official髭男dism",
       "title": "Pretender",
       "kind": "歌枠",
@@ -11921,6 +12131,16 @@
       "dUrl": "https://www.youtube.com/watch?v=j0UtOEI-3e4&t=2847s",
       "date8": 20251219,
       "rowId": "official髭男dism|pretender|歌枠|https://www.youtube.com/watch?v=j0UtOEI-3e4&t=2847s",
+      "historyKey": "official髭男dism|pretender"
+    },
+    {
+      "artist": "Official髭男dism",
+      "title": "Pretender",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=2847s",
+      "date8": 20251219,
+      "rowId": "official髭男dism|pretender|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=2847s",
       "historyKey": "official髭男dism|pretender"
     },
     {
@@ -11934,6 +12154,16 @@
       "historyKey": "supercell|ワールドイズマイン"
     },
     {
+      "artist": "supercell",
+      "title": "ワールドイズマイン",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=3830s",
+      "date8": 20251219,
+      "rowId": "supercell|ワールドイズマイン|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=3830s",
+      "historyKey": "supercell|ワールドイズマイン"
+    },
+    {
       "artist": "tuki.",
       "title": "晩餐歌",
       "kind": "歌枠",
@@ -11941,6 +12171,16 @@
       "dUrl": "https://www.youtube.com/watch?v=j0UtOEI-3e4&t=3245s",
       "date8": 20251219,
       "rowId": "tuki.|晩餐歌|歌枠|https://www.youtube.com/watch?v=j0UtOEI-3e4&t=3245s",
+      "historyKey": "tuki.|晩餐歌"
+    },
+    {
+      "artist": "tuki.",
+      "title": "晩餐歌",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=3245s",
+      "date8": 20251219,
+      "rowId": "tuki.|晩餐歌|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=3245s",
       "historyKey": "tuki.|晩餐歌"
     },
     {
@@ -11954,6 +12194,16 @@
       "historyKey": "yui|che.r.ry"
     },
     {
+      "artist": "Yui",
+      "title": "CHE.R.RY",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=1920s",
+      "date8": 20251219,
+      "rowId": "yui|che.r.ry|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=1920s",
+      "historyKey": "yui|che.r.ry"
+    },
+    {
       "artist": "すりぃ",
       "title": "ラヴィ",
       "kind": "歌枠",
@@ -11961,6 +12211,16 @@
       "dUrl": "https://www.youtube.com/watch?v=j0UtOEI-3e4&t=5433s",
       "date8": 20251219,
       "rowId": "すりぃ|ラヴィ|歌枠|https://www.youtube.com/watch?v=j0UtOEI-3e4&t=5433s",
+      "historyKey": "すりぃ|ラヴィ"
+    },
+    {
+      "artist": "すりぃ",
+      "title": "ラヴィ",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=5433s",
+      "date8": 20251219,
+      "rowId": "すりぃ|ラヴィ|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=5433s",
       "historyKey": "すりぃ|ラヴィ"
     },
     {
@@ -11974,6 +12234,16 @@
       "historyKey": "内緒のピアス|プロポーズ"
     },
     {
+      "artist": "内緒のピアス",
+      "title": "プロポーズ",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=986s",
+      "date8": 20251219,
+      "rowId": "内緒のピアス|プロポーズ|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=986s",
+      "historyKey": "内緒のピアス|プロポーズ"
+    },
+    {
       "artist": "椎名林檎",
       "title": "ギブス",
       "kind": "歌枠",
@@ -11984,6 +12254,16 @@
       "historyKey": "椎名林檎|ギブス"
     },
     {
+      "artist": "椎名林檎",
+      "title": "ギブス",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=4233s",
+      "date8": 20251219,
+      "rowId": "椎名林檎|ギブス|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=4233s",
+      "historyKey": "椎名林檎|ギブス"
+    },
+    {
       "artist": "電ポルP",
       "title": "独りんぼエンヴィー",
       "kind": "歌枠",
@@ -11991,6 +12271,16 @@
       "dUrl": "https://www.youtube.com/watch?v=j0UtOEI-3e4&t=1448s",
       "date8": 20251219,
       "rowId": "電ポルp|独りんぼエンヴィー|歌枠|https://www.youtube.com/watch?v=j0UtOEI-3e4&t=1448s",
+      "historyKey": "電ポルp|独りんぼエンヴィー"
+    },
+    {
+      "artist": "電ポルP",
+      "title": "独りんぼエンヴィー",
+      "kind": "歌枠",
+      "dText": "20251219【#歌枠 昼の部】かわいい歌練習🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=JOaTlrya6zs&t=1448s",
+      "date8": 20251219,
+      "rowId": "電ポルp|独りんぼエンヴィー|歌枠|https://www.youtube.com/watch?v=JOaTlrya6zs&t=1448s",
       "historyKey": "電ポルp|独りんぼエンヴィー"
     },
     {
@@ -18974,6 +19264,6 @@
       "historyKey": "aimer|カタオモイ"
     }
   ],
-  "total": 1897,
-  "matched": 1897
+  "total": 1926,
+  "matched": 1926
 }
