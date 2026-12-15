@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "archive",
-  "fetchedAt": "2026-12-14T11:23:51.524Z",
+  "fetchedAt": "2026-12-15T17:27:13.078Z",
   "rows": [
     {
       "artist": "ツミキ",
@@ -11475,6 +11475,16 @@
     },
     {
       "artist": "ヨルシカ",
+      "title": "ヒッチコック",
+      "kind": "歌枠",
+      "dText": "20251215【#歌枠 昼の部】お昼の歌枠🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=0L18xgwkCaY&t=1171s",
+      "date8": 20251215,
+      "rowId": "ヨルシカ|ヒッチコック|歌枠|https://www.youtube.com/watch?v=0L18xgwkCaY&t=1171s",
+      "historyKey": "ヨルシカ|ヒッチコック"
+    },
+    {
+      "artist": "ヨルシカ",
       "title": "八月、某、月明かり",
       "kind": "歌枠",
       "dText": "20251215【#歌枠 昼の部】お昼の歌枠🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
@@ -12337,11 +12347,31 @@
       "artist": "HANA",
       "title": "Blue Jeans",
       "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=1385s",
+      "date8": 20251222,
+      "rowId": "hana|blue jeans|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=1385s",
+      "historyKey": "hana|blue jeans"
+    },
+    {
+      "artist": "HANA",
+      "title": "Blue Jeans",
+      "kind": "歌枠",
       "dText": "20251222 【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=GDn01RpX_6E&t=1385s",
       "date8": 20251222,
       "rowId": "hana|blue jeans|歌枠|https://www.youtube.com/watch?v=GDn01RpX_6E&t=1385s",
       "historyKey": "hana|blue jeans"
+    },
+    {
+      "artist": "MAISONdes",
+      "title": "トウキョウ・シャンディ・ランデヴ",
+      "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=5718s",
+      "date8": 20251222,
+      "rowId": "maisondes|トウキョウ・シャンディ・ランデヴ|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=5718s",
+      "historyKey": "maisondes|トウキョウ・シャンディ・ランデヴ"
     },
     {
       "artist": "MAISONdes",
@@ -12357,6 +12387,16 @@
       "artist": "UNISON SQUARE GARDEN",
       "title": "シュガーソングとビターステップ",
       "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=680s",
+      "date8": 20251222,
+      "rowId": "unison square garden|シュガーソングとビターステップ|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=680s",
+      "historyKey": "unison square garden|シュガーソングとビターステップ"
+    },
+    {
+      "artist": "UNISON SQUARE GARDEN",
+      "title": "シュガーソングとビターステップ",
+      "kind": "歌枠",
       "dText": "20251222 【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=GDn01RpX_6E&t=680s",
       "date8": 20251222,
@@ -12367,11 +12407,41 @@
       "artist": "しぐれうい",
       "title": "粛聖!! ロリ神レクイエム☆",
       "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=3467s",
+      "date8": 20251222,
+      "rowId": "しぐれうい|粛聖!! ロリ神レクイエム☆|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=3467s",
+      "historyKey": "しぐれうい|粛聖!! ロリ神レクイエム☆"
+    },
+    {
+      "artist": "しぐれうい",
+      "title": "粛聖!! ロリ神レクイエム☆",
+      "kind": "歌枠",
       "dText": "20251222 【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=GDn01RpX_6E&t=3467s",
       "date8": 20251222,
       "rowId": "しぐれうい|粛聖!! ロリ神レクイエム☆|歌枠|https://www.youtube.com/watch?v=GDn01RpX_6E&t=3467s",
       "historyKey": "しぐれうい|粛聖!! ロリ神レクイエム☆"
+    },
+    {
+      "artist": "ずっと真夜中でいいのに。",
+      "title": "残機",
+      "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=6028s",
+      "date8": 20251222,
+      "rowId": "ずっと真夜中でいいのに。|残機|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=6028s",
+      "historyKey": "ずっと真夜中でいいのに。|残機"
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "心に穴が空いた",
+      "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=1022s",
+      "date8": 20251222,
+      "rowId": "ヨルシカ|心に穴が空いた|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=1022s",
+      "historyKey": "ヨルシカ|心に穴が空いた"
     },
     {
       "artist": "ヨルシカ",
@@ -12387,11 +12457,31 @@
       "artist": "中島美嘉",
       "title": "雪の華",
       "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=4030s",
+      "date8": 20251222,
+      "rowId": "中島美嘉|雪の華|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=4030s",
+      "historyKey": "中島美嘉|雪の華"
+    },
+    {
+      "artist": "中島美嘉",
+      "title": "雪の華",
+      "kind": "歌枠",
       "dText": "20251222 【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=GDn01RpX_6E&t=4030s",
       "date8": 20251222,
       "rowId": "中島美嘉|雪の華|歌枠|https://www.youtube.com/watch?v=GDn01RpX_6E&t=4030s",
       "historyKey": "中島美嘉|雪の華"
+    },
+    {
+      "artist": "広瀬香美",
+      "title": "Promise",
+      "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=4466s",
+      "date8": 20251222,
+      "rowId": "広瀬香美|promise|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=4466s",
+      "historyKey": "広瀬香美|promise"
     },
     {
       "artist": "広瀬香美",
@@ -12407,11 +12497,31 @@
       "artist": "椎名林檎",
       "title": "丸ノ内サディスティック(EXPO Ver.)",
       "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=342s",
+      "date8": 20251222,
+      "rowId": "椎名林檎|丸ノ内サディスティック(expo ver.)|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=342s",
+      "historyKey": "椎名林檎|丸ノ内サディスティック(expo ver.)"
+    },
+    {
+      "artist": "椎名林檎",
+      "title": "丸ノ内サディスティック(EXPO Ver.)",
+      "kind": "歌枠",
       "dText": "20251222 【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=GDn01RpX_6E&t=342s",
       "date8": 20251222,
       "rowId": "椎名林檎|丸ノ内サディスティック(expo ver.)|歌枠|https://www.youtube.com/watch?v=GDn01RpX_6E&t=342s",
       "historyKey": "椎名林檎|丸ノ内サディスティック(expo ver.)"
+    },
+    {
+      "artist": "椎名林檎",
+      "title": "流行",
+      "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=3004s",
+      "date8": 20251222,
+      "rowId": "椎名林檎|流行|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=3004s",
+      "historyKey": "椎名林檎|流行"
     },
     {
       "artist": "椎名林檎",
@@ -12427,11 +12537,31 @@
       "artist": "米津玄師",
       "title": "IRIS OUT",
       "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=5352s",
+      "date8": 20251222,
+      "rowId": "米津玄師|iris out|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=5352s",
+      "historyKey": "米津玄師|iris out"
+    },
+    {
+      "artist": "米津玄師",
+      "title": "IRIS OUT",
+      "kind": "歌枠",
       "dText": "20251222 【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
       "dUrl": "https://www.youtube.com/watch?v=GDn01RpX_6E&t=5352s",
       "date8": 20251222,
       "rowId": "米津玄師|iris out|歌枠|https://www.youtube.com/watch?v=GDn01RpX_6E&t=5352s",
       "historyKey": "米津玄師|iris out"
+    },
+    {
+      "artist": "高橋洋子",
+      "title": "魂のルフラン",
+      "kind": "歌枠",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=1690s",
+      "date8": 20251222,
+      "rowId": "高橋洋子|魂のルフラン|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=1690s",
+      "historyKey": "高橋洋子|魂のルフラン"
     },
     {
       "artist": "高橋洋子",
@@ -13002,6 +13132,16 @@
       "date8": 20260110,
       "rowId": "ちゃんみな|ハレンチ|歌枠|https://www.youtube.com/watch?v=nQ-sjDsJrjw&t=2690s",
       "historyKey": "ちゃんみな|ハレンチ"
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "強盗と花束",
+      "kind": "歌枠",
+      "dText": "20260110 【#歌枠 #耐久配信 】高評価100耐久！初見歓迎🌟楽しく歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=nQ-sjDsJrjw&t=422s",
+      "date8": 20260110,
+      "rowId": "ヨルシカ|強盗と花束|歌枠|https://www.youtube.com/watch?v=nQ-sjDsJrjw&t=422s",
+      "historyKey": "ヨルシカ|強盗と花束"
     },
     {
       "artist": "ヨルシカ",
@@ -19264,6 +19404,6 @@
       "historyKey": "aimer|カタオモイ"
     }
   ],
-  "total": 1926,
-  "matched": 1926
+  "total": 1940,
+  "matched": 1940
 }

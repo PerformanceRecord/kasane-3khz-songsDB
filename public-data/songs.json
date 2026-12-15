@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "songs",
-  "fetchedAt": "2026-12-15T08:30:10.718Z",
+  "fetchedAt": "2026-12-15T17:26:59.621Z",
   "rows": [
     {
       "artist": "9Lana",
@@ -97,7 +97,7 @@
       "rowId": "ヨルシカ|ヒッチコック|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=1021s",
       "historyRef": "history/ffe84c9e4cbd.json",
       "historyCount": 1,
-      "lastSungAt": 20261211
+      "lastSungAt": 20251215
     },
     {
       "artist": "ヨルシカ",
@@ -108,8 +108,8 @@
       "date8": 20261211,
       "rowId": "ヨルシカ|強盗と花束|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=392s",
       "historyRef": "history/09c1acff0869.json",
-      "historyCount": 1,
-      "lastSungAt": 20251218
+      "historyCount": 2,
+      "lastSungAt": 20260110
     },
     {
       "artist": "れるりり",
@@ -252,8 +252,8 @@
       "date8": 20261207,
       "rowId": "ずっと真夜中でいいのに。|残機|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=5731s",
       "historyRef": "history/030a4c213c8c.json",
-      "historyCount": 6,
-      "lastSungAt": 20251212
+      "historyCount": 7,
+      "lastSungAt": 20251222
     },
     {
       "artist": "すりぃ",
@@ -588,7 +588,7 @@
       "date8": 20261204,
       "rowId": "米津玄師|iris out|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=5515s",
       "historyRef": "history/6fa2da9927c1.json",
-      "historyCount": 14,
+      "historyCount": 15,
       "lastSungAt": 20260610
     },
     {
@@ -912,7 +912,7 @@
       "date8": 20261120,
       "rowId": "ヨルシカ|心に穴が空いた|歌枠|https://www.youtube.com/watch?v=SvquzUuUwHc&t=2126s",
       "historyRef": "history/f9bf75b8d4a7.json",
-      "historyCount": 10,
+      "historyCount": 11,
       "lastSungAt": 20261023
     },
     {
@@ -1440,7 +1440,7 @@
       "date8": 20261109,
       "rowId": "中島美嘉|雪の華|歌枠|https://www.youtube.com/watch?v=7AXhQBuJzI0&t=6005s",
       "historyRef": "history/9f8343877cce.json",
-      "historyCount": 10,
+      "historyCount": 11,
       "lastSungAt": 20260616
     },
     {
@@ -1908,7 +1908,7 @@
       "date8": 20261023,
       "rowId": "hana|blue jeans|歌枠|https://www.youtube.com/watch?v=GEQQpsdZZUM&t=1610s",
       "historyRef": "history/7522f5da2807.json",
-      "historyCount": 5,
+      "historyCount": 6,
       "lastSungAt": 20260326
     },
     {
@@ -1920,7 +1920,7 @@
       "date8": 20261023,
       "rowId": "maisondes|トウキョウ・シャンディ・ランデヴ|歌枠|https://www.youtube.com/watch?v=GEQQpsdZZUM&t=7420s",
       "historyRef": "history/6c91a391de0a.json",
-      "historyCount": 8,
+      "historyCount": 9,
       "lastSungAt": 20260716
     },
     {
@@ -2148,7 +2148,7 @@
       "date8": 20261014,
       "rowId": "unison square garden|シュガーソングとビターステップ|歌枠|https://www.youtube.com/watch?v=3PNbk43tC3M&t=8232s",
       "historyRef": "history/0d49b8446a25.json",
-      "historyCount": 1,
+      "historyCount": 2,
       "lastSungAt": 20251222
     },
     {
@@ -2604,7 +2604,7 @@
       "date8": 20260924,
       "rowId": "椎名林檎|丸ノ内サディスティック(expo ver.)|歌枠|https://www.youtube.com/watch?v=iGm-yM4lQtU&t=2681s",
       "historyRef": "history/06791e8d1fae.json",
-      "historyCount": 6,
+      "historyCount": 7,
       "lastSungAt": 20260507
     },
     {
@@ -2940,7 +2940,7 @@
       "date8": 20260914,
       "rowId": "高橋洋子|魂のルフラン|歌枠|https://www.youtube.com/watch?v=SQPAYEbA_uo&t=2284s",
       "historyRef": "history/489eb67e679e.json",
-      "historyCount": 3,
+      "historyCount": 4,
       "lastSungAt": 20260615
     },
     {
@@ -5952,7 +5952,7 @@
       "date8": 20260429,
       "rowId": "しぐれうい|粛聖!! ロリ神レクイエム☆|歌枠|https://www.youtube.com/watch?v=4tO8JAr_qJM&t=4754s",
       "historyRef": "history/12abb4227acd.json",
-      "historyCount": 6,
+      "historyCount": 7,
       "lastSungAt": 20251222
     },
     {
@@ -7116,7 +7116,7 @@
       "date8": 20260204,
       "rowId": "椎名林檎|流行|歌枠|https://www.youtube.com/watch?v=839lfQ940sI&t=1971s",
       "historyRef": "history/e505c4742f2a.json",
-      "historyCount": 2,
+      "historyCount": 3,
       "lastSungAt": 20260207
     },
     {
@@ -7236,7 +7236,7 @@
       "date8": 20260121,
       "rowId": "広瀬香美|promise|歌枠|https://www.youtube.com/watch?v=mdeFS8kgFcM&t=5809s",
       "historyRef": "history/4ab08c32d46a.json",
-      "historyCount": 5,
+      "historyCount": 6,
       "lastSungAt": 20251222
     },
     {
