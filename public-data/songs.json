@@ -1,19 +1,595 @@
 {
   "ok": true,
   "sheet": "songs",
-  "fetchedAt": "2026-12-14T11:23:41.102Z",
+  "fetchedAt": "2026-12-15T08:30:10.718Z",
   "rows": [
+    {
+      "artist": "9Lana",
+      "title": "GAME",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=1666s",
+      "date8": 20261211,
+      "rowId": "9lana|game|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=1666s",
+      "historyRef": "history/5aa639d5d6ba.json",
+      "historyCount": 1,
+      "lastSungAt": 20251023
+    },
+    {
+      "artist": "Hakubi",
+      "title": "Twilight",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=3353s",
+      "date8": 20261211,
+      "rowId": "hakubi|twilight|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=3353s",
+      "historyRef": "history/4d1581d8dc85.json",
+      "historyCount": 5,
+      "lastSungAt": 20260511
+    },
+    {
+      "artist": "HANA",
+      "title": "My Body",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=2414s",
+      "date8": 20261211,
+      "rowId": "hana|my body|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=2414s",
+      "historyRef": "history/707940303774.json",
+      "historyCount": 1,
+      "lastSungAt": 20251124
+    },
+    {
+      "artist": "MAISONdes",
+      "title": "ヨワネハキ",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=2171s",
+      "date8": 20261211,
+      "rowId": "maisondes|ヨワネハキ|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=2171s",
+      "historyRef": "history/63053d2616c4.json",
+      "historyCount": 3,
+      "lastSungAt": 20260121
+    },
+    {
+      "artist": "カヒミ・カリィ",
+      "title": "ハミングがきこえる",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=3934s",
+      "date8": 20261211,
+      "rowId": "カヒミ・カリィ|ハミングがきこえる|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=3934s",
+      "historyRef": "history/470af3bfefd5.json",
+      "historyCount": 1,
+      "lastSungAt": 20260906
+    },
+    {
+      "artist": "チョーキューメイ",
+      "title": "故のLOVE",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=1291s",
+      "date8": 20261211,
+      "rowId": "チョーキューメイ|故のlove|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=1291s",
+      "historyRef": "history/d4c261da9704.json",
+      "historyCount": 1,
+      "lastSungAt": 20261211
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "だから僕は音楽を辞めた",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=658s",
+      "date8": 20261211,
+      "rowId": "ヨルシカ|だから僕は音楽を辞めた|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=658s",
+      "historyRef": "history/3725fa0acea1.json",
+      "historyCount": 4,
+      "lastSungAt": 20260204
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "ヒッチコック",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=1021s",
+      "date8": 20261211,
+      "rowId": "ヨルシカ|ヒッチコック|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=1021s",
+      "historyRef": "history/ffe84c9e4cbd.json",
+      "historyCount": 1,
+      "lastSungAt": 20261211
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "強盗と花束",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=392s",
+      "date8": 20261211,
+      "rowId": "ヨルシカ|強盗と花束|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=392s",
+      "historyRef": "history/09c1acff0869.json",
+      "historyCount": 1,
+      "lastSungAt": 20251218
+    },
+    {
+      "artist": "れるりり",
+      "title": "ヤミタイガール",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=3045s",
+      "date8": 20261211,
+      "rowId": "れるりり|ヤミタイガール|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=3045s",
+      "historyRef": "history/84aa0a2bda5a.json",
+      "historyCount": 3,
+      "lastSungAt": 20251230
+    },
+    {
+      "artist": "桜高軽音部",
+      "title": "Don't say \"lazy\"",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=2711s",
+      "date8": 20261211,
+      "rowId": "桜高軽音部|don't say \"lazy\"|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=2711s",
+      "historyRef": "history/d32cf20e9ee8.json",
+      "historyCount": 1,
+      "lastSungAt": 20260309
+    },
+    {
+      "artist": "東京事変",
+      "title": "能動的三分間",
+      "kind": "歌枠",
+      "dText": "20261211 【#歌枠 】元気なお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=3699s",
+      "date8": 20261211,
+      "rowId": "東京事変|能動的三分間|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=3699s",
+      "historyRef": "history/e49e41bd6abb.json",
+      "historyCount": 13,
+      "lastSungAt": 20260517
+    },
+    {
+      "artist": "Ayumu Imazu",
+      "title": "結び",
+      "kind": "ショート",
+      "dText": "20261209 結び / Ayumu Imazu 歌ってみた #shorts",
+      "dUrl": "https://www.youtube.com/watch?v=1G8Gsqt4Pnc",
+      "date8": 20261209,
+      "rowId": "ayumu imazu|結び|ショート|https://www.youtube.com/watch?v=1G8Gsqt4Pnc",
+      "historyRef": "history/3e181617b6b2.json",
+      "historyCount": 1,
+      "lastSungAt": 20261209
+    },
+    {
+      "artist": "Ariana Grande",
+      "title": "Santa Tell Me",
+      "kind": "ショート",
+      "dText": "20261207 Santa Tell Me / Ariana Grande 歌ってみた #shorts",
+      "dUrl": "https://www.youtube.com/watch?v=kFL6XlhZpoI",
+      "date8": 20261207,
+      "rowId": "ariana grande|santa tell me|ショート|https://www.youtube.com/watch?v=kFL6XlhZpoI",
+      "historyRef": "history/f75e981b47aa.json",
+      "historyCount": 1,
+      "lastSungAt": 20261207
+    },
+    {
+      "artist": "9Lana",
+      "title": "BALALAIKA(Acoustic)",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=3307s",
+      "date8": 20261207,
+      "rowId": "9lana|balalaika(acoustic)|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=3307s",
+      "historyRef": "history/55d183af4e0f.json",
+      "historyCount": 1,
+      "lastSungAt": 20250904
+    },
+    {
+      "artist": "9Lana",
+      "title": "チンチロリズム",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=3629s",
+      "date8": 20261207,
+      "rowId": "9lana|チンチロリズム|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=3629s",
+      "historyRef": "history/72c2a22c267c.json",
+      "historyCount": 1,
+      "lastSungAt": 20261207
+    },
+    {
+      "artist": "BEAT CRUSADERS",
+      "title": "Moon On The Water",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=457s",
+      "date8": 20261207,
+      "rowId": "beat crusaders|moon on the water|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=457s",
+      "historyRef": "history/ca0a1c665c7d.json",
+      "historyCount": 5,
+      "lastSungAt": 20260616
+    },
+    {
+      "artist": "EGO-WRAPPIN'",
+      "title": "くちばしにチェリー",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4984s",
+      "date8": 20261207,
+      "rowId": "ego-wrappin'|くちばしにチェリー|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4984s",
+      "historyRef": "history/72a4f25dd1e3.json",
+      "historyCount": 4,
+      "lastSungAt": 20260716
+    },
+    {
+      "artist": "YOASOBI",
+      "title": "夜に駆ける",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=2206s",
+      "date8": 20261207,
+      "rowId": "yoasobi|夜に駆ける|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=2206s",
+      "historyRef": "history/f9d2780600ae.json",
+      "historyCount": 2,
+      "lastSungAt": 20261113
+    },
+    {
+      "artist": "くじら",
+      "title": "ねむるまち feat.yama",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=1127s",
+      "date8": 20261207,
+      "rowId": "くじら|ねむるまち feat.yama|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=1127s",
+      "historyRef": "history/409cbff0cac6.json",
+      "historyCount": 1,
+      "lastSungAt": 20261207
+    },
+    {
+      "artist": "ずっと真夜中でいいのに。",
+      "title": "残機",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=5731s",
+      "date8": 20261207,
+      "rowId": "ずっと真夜中でいいのに。|残機|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=5731s",
+      "historyRef": "history/030a4c213c8c.json",
+      "historyCount": 6,
+      "lastSungAt": 20251212
+    },
+    {
+      "artist": "すりぃ",
+      "title": "エゴロック",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=5406s",
+      "date8": 20261207,
+      "rowId": "すりぃ|エゴロック|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=5406s",
+      "historyRef": "history/ed7ebdcade83.json",
+      "historyCount": 2,
+      "lastSungAt": 20250913
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "雨晴るる",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4010s",
+      "date8": 20261207,
+      "rowId": "ヨルシカ|雨晴るる|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4010s",
+      "historyRef": "history/f6c4bfc337eb.json",
+      "historyCount": 2,
+      "lastSungAt": 20260521
+    },
+    {
+      "artist": "花彩音_3kHz",
+      "title": "あめのうた",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4258s",
+      "date8": 20261207,
+      "rowId": "花彩音_3khz|あめのうた|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4258s",
+      "historyRef": "history/82c50acede14.json",
+      "historyCount": 3,
+      "lastSungAt": 20260814
+    },
+    {
+      "artist": "星街すいせい",
+      "title": "Caramel Pain",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=2987s",
+      "date8": 20261207,
+      "rowId": "星街すいせい|caramel pain|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=2987s",
+      "historyRef": "history/8a21b22105e7.json",
+      "historyCount": 11,
+      "lastSungAt": 20260513
+    },
+    {
+      "artist": "星街すいせい",
+      "title": "Stellar Stellar",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=2587s",
+      "date8": 20261207,
+      "rowId": "星街すいせい|stellar stellar|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=2587s",
+      "historyRef": "history/cd97878146de.json",
+      "historyCount": 4,
+      "lastSungAt": 20260130
+    },
+    {
+      "artist": "千石撫子(花澤香菜)",
+      "title": "恋愛サーキュレーション",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=1835s",
+      "date8": 20261207,
+      "rowId": "千石撫子(花澤香菜)|恋愛サーキュレーション|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=1835s",
+      "historyRef": "history/a543d09a10b9.json",
+      "historyCount": 3,
+      "lastSungAt": 20250909
+    },
+    {
+      "artist": "椎名林檎",
+      "title": "17",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=751s",
+      "date8": 20261207,
+      "rowId": "椎名林檎|17|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=751s",
+      "historyRef": "history/85aa241ff10a.json",
+      "historyCount": 4,
+      "lastSungAt": 20260907
+    },
+    {
+      "artist": "冨岡愛",
+      "title": "グッドバイバイ",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=30s",
+      "date8": 20261207,
+      "rowId": "冨岡愛|グッドバイバイ|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=30s",
+      "historyRef": "history/b4e9283f965d.json",
+      "historyCount": 2,
+      "lastSungAt": 20260812
+    },
+    {
+      "artist": "矢井田瞳",
+      "title": "Life's Like A Love Song",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=1388s",
+      "date8": 20261207,
+      "rowId": "矢井田瞳|life's like a love song|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=1388s",
+      "historyRef": "history/ae680682244f.json",
+      "historyCount": 4,
+      "lastSungAt": 20251201
+    },
+    {
+      "artist": "緑黄色社会",
+      "title": "花になって",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4652s",
+      "date8": 20261207,
+      "rowId": "緑黄色社会|花になって|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4652s",
+      "historyRef": "history/91cfc7d64443.json",
+      "historyCount": 10,
+      "lastSungAt": 20260610
+    },
+    {
+      "artist": "meiyo",
+      "title": "クエスチョン",
+      "kind": "ショート",
+      "dText": "20261206 【ここのスイッチを押すと大変身？】クエスチョン / meiyo 歌ってみた#shorts",
+      "dUrl": "https://www.youtube.com/watch?v=yj-45X4tQUI",
+      "date8": 20261206,
+      "rowId": "meiyo|クエスチョン|ショート|https://www.youtube.com/watch?v=yj-45X4tQUI",
+      "historyRef": "history/f8f9e23fa92e.json",
+      "historyCount": 1,
+      "lastSungAt": 20261206
+    },
+    {
+      "artist": "meiyo",
+      "title": "なにやってもうまくいかない",
+      "kind": "ショート",
+      "dText": "20261204 なにやってもうまくいかない / meiyo 歌ってみた #shorts",
+      "dUrl": "https://www.youtube.com/watch?v=cg65bXPtYzI",
+      "date8": 20261204,
+      "rowId": "meiyo|なにやってもうまくいかない|ショート|https://www.youtube.com/watch?v=cg65bXPtYzI",
+      "historyRef": "history/aba703ac55b6.json",
+      "historyCount": 1,
+      "lastSungAt": 20261204
+    },
+    {
+      "artist": "9Lana",
+      "title": "ネオラダイト",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=6068s",
+      "date8": 20261204,
+      "rowId": "9lana|ネオラダイト|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=6068s",
+      "historyRef": "history/9366c8dc6a12.json",
+      "historyCount": 2,
+      "lastSungAt": 20261007
+    },
     {
       "artist": "EGOIST",
       "title": "All Alone With You",
-      "kind": "ショート",
-      "dText": "20261203 All Alone With You / EGOIST 歌ってみた #shorts",
-      "dUrl": "https://www.youtube.com/watch?v=aKBlv1QMTRY",
-      "date8": 20261203,
-      "rowId": "egoist|all alone with you|ショート|https://www.youtube.com/watch?v=aKBlv1QMTRY",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=4760s",
+      "date8": 20261204,
+      "rowId": "egoist|all alone with you|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=4760s",
       "historyRef": "history/3817cb1ca40a.json",
       "historyCount": 1,
-      "lastSungAt": 20261203
+      "lastSungAt": 20261204
+    },
+    {
+      "artist": "meiyo",
+      "title": "なにやってもうまくいかない (feat.asmi)",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=332s",
+      "date8": 20261204,
+      "rowId": "meiyo|なにやってもうまくいかない (feat.asmi)|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=332s",
+      "historyRef": "history/ab75aae130e9.json",
+      "historyCount": 1,
+      "lastSungAt": 20261204
+    },
+    {
+      "artist": "yama",
+      "title": "a.m.3:21",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=1956s",
+      "date8": 20261204,
+      "rowId": "yama|a.m.3:21|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=1956s",
+      "historyRef": "history/d7ae9cafc0d3.json",
+      "historyCount": 1,
+      "lastSungAt": 20261204
+    },
+    {
+      "artist": "yama",
+      "title": "ねむるまち",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=1609s",
+      "date8": 20261204,
+      "rowId": "yama|ねむるまち|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=1609s",
+      "historyRef": "history/968c0db08cd1.json",
+      "historyCount": 1,
+      "lastSungAt": 20261204
+    },
+    {
+      "artist": "とあ",
+      "title": "アイシテ",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=1257s",
+      "date8": 20261204,
+      "rowId": "とあ|アイシテ|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=1257s",
+      "historyRef": "history/65b9133e9136.json",
+      "historyCount": 1,
+      "lastSungAt": 20261204
+    },
+    {
+      "artist": "ナナホシ管弦楽団",
+      "title": "抜錨",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=6551s",
+      "date8": 20261204,
+      "rowId": "ナナホシ管弦楽団|抜錨|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=6551s",
+      "historyRef": "history/5fefbaf551f4.json",
+      "historyCount": 14,
+      "lastSungAt": 20251230
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "パレード",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=2717s",
+      "date8": 20261204,
+      "rowId": "ヨルシカ|パレード|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=2717s",
+      "historyRef": "history/fe4e6082bc89.json",
+      "historyCount": 9,
+      "lastSungAt": 20260807
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "ブレーメン",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=3162s",
+      "date8": 20261204,
+      "rowId": "ヨルシカ|ブレーメン|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=3162s",
+      "historyRef": "history/d9ec9551e4bd.json",
+      "historyCount": 4,
+      "lastSungAt": 20260807
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "櫂",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=7007s",
+      "date8": 20261204,
+      "rowId": "ヨルシカ|櫂|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=7007s",
+      "historyRef": "history/c5638a5c1133.json",
+      "historyCount": 3,
+      "lastSungAt": 20260817
+    },
+    {
+      "artist": "レキシ",
+      "title": "きらきら武士",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=3571s",
+      "date8": 20261204,
+      "rowId": "レキシ|きらきら武士|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=3571s",
+      "historyRef": "history/87aa0eb778c7.json",
+      "historyCount": 1,
+      "lastSungAt": 20261204
+    },
+    {
+      "artist": "相対性理論",
+      "title": "ミス・パラレルワールド",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=2301s",
+      "date8": 20261204,
+      "rowId": "相対性理論|ミス・パラレルワールド|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=2301s",
+      "historyRef": "history/066f98fc92a3.json",
+      "historyCount": 3,
+      "lastSungAt": 20251118
+    },
+    {
+      "artist": "東京事変",
+      "title": "キラーチューン",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=4045s",
+      "date8": 20261204,
+      "rowId": "東京事変|キラーチューン|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=4045s",
+      "historyRef": "history/61a047e1ed27.json",
+      "historyCount": 10,
+      "lastSungAt": 20260817
+    },
+    {
+      "artist": "東京事変",
+      "title": "メトロ",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=4279s",
+      "date8": 20261204,
+      "rowId": "東京事変|メトロ|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=4279s",
+      "historyRef": "history/09212b1477f3.json",
+      "historyCount": 1,
+      "lastSungAt": 20261204
+    },
+    {
+      "artist": "藤原さくら",
+      "title": "「かわいい」",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=640s",
+      "date8": 20261204,
+      "rowId": "藤原さくら|「かわいい」|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=640s",
+      "historyRef": "history/cd41b1fc756e.json",
+      "historyCount": 1,
+      "lastSungAt": 20260521
+    },
+    {
+      "artist": "米津玄師",
+      "title": "IRIS OUT",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=5515s",
+      "date8": 20261204,
+      "rowId": "米津玄師|iris out|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=5515s",
+      "historyRef": "history/6fa2da9927c1.json",
+      "historyCount": 14,
+      "lastSungAt": 20260610
     },
     {
       "artist": "絢香 歌ってみた",
@@ -268,18 +844,6 @@
       "lastSungAt": 20261111
     },
     {
-      "artist": "レキシ",
-      "title": "きらきら武士",
-      "kind": "歌枠",
-      "dText": "20261121 【#うたすきV大復活歌枠リレー】テンション爆上げ🔥最高に輝け✨🌐花彩音_3kHz【#vtuber 】",
-      "dUrl": "https://www.youtube.com/watch?v=irX9v97WocY&t=955s",
-      "date8": 20261121,
-      "rowId": "レキシ|きらきら武士|歌枠|https://www.youtube.com/watch?v=irX9v97WocY&t=955s",
-      "historyRef": "history/87aa0eb778c7.json",
-      "historyCount": 1,
-      "lastSungAt": 20261121
-    },
-    {
       "artist": "松平健",
       "title": "マツケンサンバII",
       "kind": "歌枠",
@@ -386,18 +950,6 @@
       "historyRef": "history/192015a2d311.json",
       "historyCount": 11,
       "lastSungAt": 20261030
-    },
-    {
-      "artist": "くじら",
-      "title": "ねむるまち feat.yama",
-      "kind": "ショート",
-      "dText": "20261119 ねむるまち feat.yama / くじら #歌ってみた #shorts",
-      "dUrl": "https://www.youtube.com/watch?v=iD7Y8_dGEtw",
-      "date8": 20261119,
-      "rowId": "くじら|ねむるまち feat.yama|ショート|https://www.youtube.com/watch?v=iD7Y8_dGEtw",
-      "historyRef": "history/409cbff0cac6.json",
-      "historyCount": 1,
-      "lastSungAt": 20261119
     },
     {
       "artist": "榊ネス",
@@ -518,18 +1070,6 @@
       "historyRef": "history/deda669b5153.json",
       "historyCount": 10,
       "lastSungAt": 20260228
-    },
-    {
-      "artist": "YOASOBI",
-      "title": "夜に駆ける",
-      "kind": "歌枠",
-      "dText": "20261116 【#歌枠 】恋愛ソング歌枠🩷今週は歌枠リレーがあるよ♪⚛️🌐ROM歓迎【#vtuber 】",
-      "dUrl": "https://www.youtube.com/watch?v=kp8dNrlV8P0&t=485s",
-      "date8": 20261116,
-      "rowId": "yoasobi|夜に駆ける|歌枠|https://www.youtube.com/watch?v=kp8dNrlV8P0&t=485s",
-      "historyRef": "history/f9d2780600ae.json",
-      "historyCount": 2,
-      "lastSungAt": 20261113
     },
     {
       "artist": "すりぃ",
@@ -748,18 +1288,6 @@
       "lastSungAt": 20261110
     },
     {
-      "artist": "9Lana",
-      "title": "チンチロリズム",
-      "kind": "ショート",
-      "dText": "20261109 【生歌】 チンチロリズム / 9Lana #歌ってみた #9lana #vtuber #歌枠",
-      "dUrl": "https://www.youtube.com/watch?v=TRPrAB26NXI",
-      "date8": 20261109,
-      "rowId": "9lana|チンチロリズム|ショート|https://www.youtube.com/watch?v=TRPrAB26NXI",
-      "historyRef": "history/72c2a22c267c.json",
-      "historyCount": 1,
-      "lastSungAt": 20261109
-    },
-    {
       "artist": "Ado",
       "title": "ギラギラ",
       "kind": "歌枠",
@@ -878,18 +1406,6 @@
       "historyRef": "history/204dd6287484.json",
       "historyCount": 7,
       "lastSungAt": 20260923
-    },
-    {
-      "artist": "ヨルシカ",
-      "title": "ブレーメン",
-      "kind": "歌枠",
-      "dText": "20261109 【#歌枠 】今日もおつかれさま🌸平日の癒し歌枠⚛️🌐花彩音_3kHz【#vtuber 】",
-      "dUrl": "https://www.youtube.com/watch?v=7AXhQBuJzI0&t=247s",
-      "date8": 20261109,
-      "rowId": "ヨルシカ|ブレーメン|歌枠|https://www.youtube.com/watch?v=7AXhQBuJzI0&t=247s",
-      "historyRef": "history/d9ec9551e4bd.json",
-      "historyCount": 4,
-      "lastSungAt": 20260807
     },
     {
       "artist": "ヨルシカ",
@@ -1121,18 +1637,6 @@
     },
     {
       "artist": "東京事変",
-      "title": "キラーチューン",
-      "kind": "歌枠",
-      "dText": "20261104 【#歌枠 】今日もおつかれさま🌸平日の癒し歌枠⚛️🌐花彩音_3kHz【#vtuber 】",
-      "dUrl": "https://www.youtube.com/watch?v=jolZZ82itQM&t=3723s",
-      "date8": 20261104,
-      "rowId": "東京事変|キラーチューン|歌枠|https://www.youtube.com/watch?v=jolZZ82itQM&t=3723s",
-      "historyRef": "history/61a047e1ed27.json",
-      "historyCount": 10,
-      "lastSungAt": 20260817
-    },
-    {
-      "artist": "東京事変",
       "title": "透明人間",
       "kind": "歌枠",
       "dText": "20261104 【#歌枠 】今日もおつかれさま🌸平日の癒し歌枠⚛️🌐花彩音_3kHz【#vtuber 】",
@@ -1190,18 +1694,6 @@
       "historyRef": "history/deedd3fe0f6c.json",
       "historyCount": 7,
       "lastSungAt": 20260927
-    },
-    {
-      "artist": "9Lana",
-      "title": "GAME",
-      "kind": "歌枠",
-      "dText": "20261030 【#歌枠 】🎃ハロウィン 歌枠⚛️🌐🌸花彩音_3kHz【#vtuber 】",
-      "dUrl": "https://www.youtube.com/watch?v=udngsXCIHpQ&t=7006s",
-      "date8": 20261030,
-      "rowId": "9lana|game|歌枠|https://www.youtube.com/watch?v=udngsXCIHpQ&t=7006s",
-      "historyRef": "history/5aa639d5d6ba.json",
-      "historyCount": 1,
-      "lastSungAt": 20251023
     },
     {
       "artist": "Ado",
@@ -1313,18 +1805,6 @@
     },
     {
       "artist": "椎名林檎",
-      "title": "17",
-      "kind": "歌枠",
-      "dText": "20261030 【#歌枠 】🎃ハロウィン 歌枠⚛️🌐🌸花彩音_3kHz【#vtuber 】",
-      "dUrl": "https://www.youtube.com/watch?v=udngsXCIHpQ&t=3396s",
-      "date8": 20261030,
-      "rowId": "椎名林檎|17|歌枠|https://www.youtube.com/watch?v=udngsXCIHpQ&t=3396s",
-      "historyRef": "history/85aa241ff10a.json",
-      "historyCount": 4,
-      "lastSungAt": 20260907
-    },
-    {
-      "artist": "椎名林檎",
       "title": "本能",
       "kind": "歌枠",
       "dText": "20261030 【#歌枠 】🎃ハロウィン 歌枠⚛️🌐🌸花彩音_3kHz【#vtuber 】",
@@ -1385,18 +1865,6 @@
     },
     {
       "artist": "9Lana",
-      "title": "ネオラダイト",
-      "kind": "歌枠",
-      "dText": "20261023 【縦型】歌枠🌟今週もおつかれさま！元気な歌を歌います【#vtuber #shorts 】",
-      "dUrl": "https://www.youtube.com/watch?v=GEQQpsdZZUM&t=6576s",
-      "date8": 20261023,
-      "rowId": "9lana|ネオラダイト|歌枠|https://www.youtube.com/watch?v=GEQQpsdZZUM&t=6576s",
-      "historyRef": "history/9366c8dc6a12.json",
-      "historyCount": 2,
-      "lastSungAt": 20261007
-    },
-    {
-      "artist": "9Lana",
       "title": "右ポケット",
       "kind": "歌枠",
       "dText": "20261023 【縦型】歌枠🌟今週もおつかれさま！元気な歌を歌います【#vtuber #shorts 】",
@@ -1442,18 +1910,6 @@
       "historyRef": "history/7522f5da2807.json",
       "historyCount": 5,
       "lastSungAt": 20260326
-    },
-    {
-      "artist": "HANA",
-      "title": "My Body",
-      "kind": "歌枠",
-      "dText": "20261023 【縦型】歌枠🌟今週もおつかれさま！元気な歌を歌います【#vtuber #shorts 】",
-      "dUrl": "https://www.youtube.com/watch?v=GEQQpsdZZUM&t=1284s",
-      "date8": 20261023,
-      "rowId": "hana|my body|歌枠|https://www.youtube.com/watch?v=GEQQpsdZZUM&t=1284s",
-      "historyRef": "history/707940303774.json",
-      "historyCount": 1,
-      "lastSungAt": 20251124
     },
     {
       "artist": "MAISONdes",
@@ -1720,18 +2176,6 @@
       "lastSungAt": 20260622
     },
     {
-      "artist": "チョーキューメイ",
-      "title": "故のLOVE",
-      "kind": "歌枠",
-      "dText": "20261014 【縦型】歌枠・タイトルが長い曲を歌います #vtuber #shorts",
-      "dUrl": "https://www.youtube.com/watch?v=3PNbk43tC3M&t=2497s",
-      "date8": 20261014,
-      "rowId": "チョーキューメイ|故のlove|歌枠|https://www.youtube.com/watch?v=3PNbk43tC3M&t=2497s",
-      "historyRef": "history/d4c261da9704.json",
-      "historyCount": 1,
-      "lastSungAt": 20261014
-    },
-    {
       "artist": "ピノキオピー",
       "title": "ノンブレス・オブリージュ",
       "kind": "歌枠",
@@ -1862,18 +2306,6 @@
       "historyRef": "history/60e3c7e7c640.json",
       "historyCount": 1,
       "lastSungAt": 20261008
-    },
-    {
-      "artist": "9Lana",
-      "title": "BALALAIKA(Acoustic)",
-      "kind": "歌枠",
-      "dText": "20261007 【#歌枠 】平日の夜にゆっくり聴いてね⚛️🌐🌸花彩音_3kHz【#vtuber 】",
-      "dUrl": "https://www.youtube.com/watch?v=XHBdDIuTiMs&t=2438s",
-      "date8": 20261007,
-      "rowId": "9lana|balalaika(acoustic)|歌枠|https://www.youtube.com/watch?v=XHBdDIuTiMs&t=2438s",
-      "historyRef": "history/55d183af4e0f.json",
-      "historyCount": 1,
-      "lastSungAt": 20250904
     },
     {
       "artist": "9Lana",
@@ -2128,18 +2560,6 @@
       "lastSungAt": 20260713
     },
     {
-      "artist": "ヨルシカ",
-      "title": "パレード",
-      "kind": "歌枠",
-      "dText": "20260924 【#歌枠 】土日は歌枠リレーに出ます⚛️ココロに届く歌を練習します🌐🌸花彩音_3kHz【#vtuber 】",
-      "dUrl": "https://www.youtube.com/watch?v=iGm-yM4lQtU&t=1974s",
-      "date8": 20260924,
-      "rowId": "ヨルシカ|パレード|歌枠|https://www.youtube.com/watch?v=iGm-yM4lQtU&t=1974s",
-      "historyRef": "history/fe4e6082bc89.json",
-      "historyCount": 9,
-      "lastSungAt": 20260807
-    },
-    {
       "artist": "ロクデナシ",
       "title": "言の刃",
       "kind": "歌枠",
@@ -2198,18 +2618,6 @@
       "historyRef": "history/7c6aebad2da2.json",
       "historyCount": 5,
       "lastSungAt": 20260513
-    },
-    {
-      "artist": "東京事変",
-      "title": "能動的三分間",
-      "kind": "歌枠",
-      "dText": "20260924 【#歌枠 】土日は歌枠リレーに出ます⚛️ココロに届く歌を練習します🌐🌸花彩音_3kHz【#vtuber 】",
-      "dUrl": "https://www.youtube.com/watch?v=iGm-yM4lQtU&t=6400s",
-      "date8": 20260924,
-      "rowId": "東京事変|能動的三分間|歌枠|https://www.youtube.com/watch?v=iGm-yM4lQtU&t=6400s",
-      "historyRef": "history/e49e41bd6abb.json",
-      "historyCount": 13,
-      "lastSungAt": 20260517
     },
     {
       "artist": "日向電工",
@@ -2320,18 +2728,6 @@
       "lastSungAt": 20260807
     },
     {
-      "artist": "カヒミ・カリィ",
-      "title": "ハミングがきこえる",
-      "kind": "歌枠",
-      "dText": "20260923 【#歌枠 】“高低差” 歌枠⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#vtuber #ボイトレ 】",
-      "dUrl": "https://www.youtube.com/watch?v=74nrDbTNr9w&t=7828s",
-      "date8": 20260923,
-      "rowId": "カヒミ・カリィ|ハミングがきこえる|歌枠|https://www.youtube.com/watch?v=74nrDbTNr9w&t=7828s",
-      "historyRef": "history/470af3bfefd5.json",
-      "historyCount": 1,
-      "lastSungAt": 20260906
-    },
-    {
       "artist": "ヨルシカ",
       "title": "憂一乗",
       "kind": "歌枠",
@@ -2342,18 +2738,6 @@
       "historyRef": "history/99db42bc8122.json",
       "historyCount": 12,
       "lastSungAt": 20260807
-    },
-    {
-      "artist": "ヨルシカ",
-      "title": "櫂",
-      "kind": "歌枠",
-      "dText": "20260923 【#歌枠 】“高低差” 歌枠⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#vtuber #ボイトレ 】",
-      "dUrl": "https://www.youtube.com/watch?v=74nrDbTNr9w&t=3428s",
-      "date8": 20260923,
-      "rowId": "ヨルシカ|櫂|歌枠|https://www.youtube.com/watch?v=74nrDbTNr9w&t=3428s",
-      "historyRef": "history/c5638a5c1133.json",
-      "historyCount": 3,
-      "lastSungAt": 20260817
     },
     {
       "artist": "宇多田ヒカル",
@@ -2606,18 +2990,6 @@
       "historyRef": "history/e03baed14ba4.json",
       "historyCount": 1,
       "lastSungAt": 20260914
-    },
-    {
-      "artist": "緑黄色社会",
-      "title": "花になって",
-      "kind": "歌枠",
-      "dText": "20260914 【#歌枠 】アニソン縛り歌枠⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#vtuber #アニソン 】",
-      "dUrl": "https://www.youtube.com/watch?v=SQPAYEbA_uo&t=6424s",
-      "date8": 20260914,
-      "rowId": "緑黄色社会|花になって|歌枠|https://www.youtube.com/watch?v=SQPAYEbA_uo&t=6424s",
-      "historyRef": "history/91cfc7d64443.json",
-      "historyCount": 10,
-      "lastSungAt": 20260610
     },
     {
       "artist": "林原めぐみ",
@@ -3004,18 +3376,6 @@
       "lastSungAt": 20260401
     },
     {
-      "artist": "EGO-WRAPPIN'",
-      "title": "くちばしにチェリー",
-      "kind": "歌枠",
-      "dText": "20260824 【#歌枠 】月曜の元気な歌枠⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=9_y5QlSnMSs&t=5689s",
-      "date8": 20260824,
-      "rowId": "ego-wrappin'|くちばしにチェリー|歌枠|https://www.youtube.com/watch?v=9_y5QlSnMSs&t=5689s",
-      "historyRef": "history/72a4f25dd1e3.json",
-      "historyCount": 4,
-      "lastSungAt": 20260716
-    },
-    {
       "artist": "Neru",
       "title": "ロストワンの号哭",
       "kind": "歌枠",
@@ -3364,18 +3724,6 @@
       "lastSungAt": 20260823
     },
     {
-      "artist": "BEAT CRUSADERS",
-      "title": "Moon On The Water",
-      "kind": "歌枠",
-      "dText": "20260817 【#歌枠 】月用の夜に元気に歌います⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=cVzXs_wJjd8&t=6792s",
-      "date8": 20260817,
-      "rowId": "beat crusaders|moon on the water|歌枠|https://www.youtube.com/watch?v=cVzXs_wJjd8&t=6792s",
-      "historyRef": "history/ca0a1c665c7d.json",
-      "historyCount": 5,
-      "lastSungAt": 20260616
-    },
-    {
       "artist": "GO!GO!7188",
       "title": "C7",
       "kind": "歌枠",
@@ -3496,30 +3844,6 @@
       "lastSungAt": 20260517
     },
     {
-      "artist": "千石撫子(花澤香菜)",
-      "title": "恋愛サーキュレーション",
-      "kind": "歌枠",
-      "dText": "20260817 【#歌枠 】月用の夜に元気に歌います⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=cVzXs_wJjd8&t=827s",
-      "date8": 20260817,
-      "rowId": "千石撫子(花澤香菜)|恋愛サーキュレーション|歌枠|https://www.youtube.com/watch?v=cVzXs_wJjd8&t=827s",
-      "historyRef": "history/a543d09a10b9.json",
-      "historyCount": 3,
-      "lastSungAt": 20250909
-    },
-    {
-      "artist": "冨岡愛",
-      "title": "グッドバイバイ",
-      "kind": "歌枠",
-      "dText": "20260817 【#歌枠 】月用の夜に元気に歌います⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=cVzXs_wJjd8&t=6037s",
-      "date8": 20260817,
-      "rowId": "冨岡愛|グッドバイバイ|歌枠|https://www.youtube.com/watch?v=cVzXs_wJjd8&t=6037s",
-      "historyRef": "history/b4e9283f965d.json",
-      "historyCount": 2,
-      "lastSungAt": 20260812
-    },
-    {
       "artist": "Mrs. GREEN APPLE",
       "title": "青と夏",
       "kind": "ショート",
@@ -3592,18 +3916,6 @@
       "lastSungAt": 20260511
     },
     {
-      "artist": "星街すいせい",
-      "title": "Caramel Pain",
-      "kind": "歌枠",
-      "dText": "20260814 【#歌枠 】今週もお疲れ様です🌟元気に歌います⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=AiTSof6Q6hg&t=2220s",
-      "date8": 20260814,
-      "rowId": "星街すいせい|caramel pain|歌枠|https://www.youtube.com/watch?v=AiTSof6Q6hg&t=2220s",
-      "historyRef": "history/8a21b22105e7.json",
-      "historyCount": 11,
-      "lastSungAt": 20260513
-    },
-    {
       "artist": "相対性理論",
       "title": "スマトラ警備隊",
       "kind": "歌枠",
@@ -3650,18 +3962,6 @@
       "historyRef": "history/e58a2b5b7119.json",
       "historyCount": 5,
       "lastSungAt": 20260527
-    },
-    {
-      "artist": "米津玄師",
-      "title": "IRIS OUT",
-      "kind": "歌枠",
-      "dText": "20260814 【#歌枠 】今週もお疲れ様です🌟元気に歌います⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=AiTSof6Q6hg&t=2552s",
-      "date8": 20260814,
-      "rowId": "米津玄師|iris out|歌枠|https://www.youtube.com/watch?v=AiTSof6Q6hg&t=2552s",
-      "historyRef": "history/6fa2da9927c1.json",
-      "historyCount": 14,
-      "lastSungAt": 20260610
     },
     {
       "artist": "ゆうゆ",
@@ -4132,18 +4432,6 @@
       "lastSungAt": 20260716
     },
     {
-      "artist": "MAISONdes",
-      "title": "ヨワネハキ",
-      "kind": "歌枠",
-      "dText": "20260716 【#歌枠 】作業BGMにどうぞ・のんびり歌枠⚛️🌐初見さんROM歓迎🌸花彩音_3kHz【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=ko-7BdZ98NQ&t=4509s",
-      "date8": 20260716,
-      "rowId": "maisondes|ヨワネハキ|歌枠|https://www.youtube.com/watch?v=ko-7BdZ98NQ&t=4509s",
-      "historyRef": "history/63053d2616c4.json",
-      "historyCount": 3,
-      "lastSungAt": 20260121
-    },
-    {
       "artist": "SEKAI NO OWARI",
       "title": "RPG",
       "kind": "歌枠",
@@ -4336,18 +4624,6 @@
       "lastSungAt": 20260713
     },
     {
-      "artist": "ヨルシカ",
-      "title": "雨晴るる",
-      "kind": "歌枠",
-      "dText": "20260713 【#歌枠 】月曜の青春パンクな歌枠⚛️🌐初見さんROM歓迎🌸花彩音_3kHz【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=vpLO3OcLw7g&t=5401s",
-      "date8": 20260713,
-      "rowId": "ヨルシカ|雨晴るる|歌枠|https://www.youtube.com/watch?v=vpLO3OcLw7g&t=5401s",
-      "historyRef": "history/f6c4bfc337eb.json",
-      "historyCount": 2,
-      "lastSungAt": 20260521
-    },
-    {
       "artist": "可不と香椎モイミ",
       "title": "キャットラビング",
       "kind": "歌枠",
@@ -4406,18 +4682,6 @@
       "historyRef": "history/72a0529894f7.json",
       "historyCount": 1,
       "lastSungAt": 20260622
-    },
-    {
-      "artist": "Hakubi",
-      "title": "Twilight",
-      "kind": "歌枠",
-      "dText": "20260622 【#歌枠 】月曜にチルな歌枠⚛️🌐初見さんROM歓迎🌸花彩音_3kHz【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=B3ICS3xhgB4&t=2417s",
-      "date8": 20260622,
-      "rowId": "hakubi|twilight|歌枠|https://www.youtube.com/watch?v=B3ICS3xhgB4&t=2417s",
-      "historyRef": "history/4d1581d8dc85.json",
-      "historyCount": 5,
-      "lastSungAt": 20260511
     },
     {
       "artist": "Lisa",
@@ -4610,18 +4874,6 @@
       "historyRef": "history/2430e21e507b.json",
       "historyCount": 2,
       "lastSungAt": 20260319
-    },
-    {
-      "artist": "矢井田瞳",
-      "title": "Life's Like A Love Song",
-      "kind": "歌枠",
-      "dText": "20260616 【#歌枠 】深夜にチルな歌枠⚛️🌐初見さんROM歓迎🌸花彩音_3kHz【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=domKgZ9vAj8&t=2959s",
-      "date8": 20260616,
-      "rowId": "矢井田瞳|life's like a love song|歌枠|https://www.youtube.com/watch?v=domKgZ9vAj8&t=2959s",
-      "historyRef": "history/ae680682244f.json",
-      "historyCount": 4,
-      "lastSungAt": 20251201
     },
     {
       "artist": "Avril Lavigne",
@@ -4852,18 +5104,6 @@
       "lastSungAt": 20250830
     },
     {
-      "artist": "花彩音_3kHz",
-      "title": "あめのうた",
-      "kind": "歌ってみた",
-      "dText": "20260609 【梅雨なので雨の曲を作りました】 あめのうた /花彩音_3kHz #雨 #オリジナル曲 #新人vtuber",
-      "dUrl": "https://www.youtube.com/watch?v=ttteSuAGL9Q",
-      "date8": 20260609,
-      "rowId": "花彩音_3khz|あめのうた|歌ってみた|https://www.youtube.com/watch?v=ttteSuAGL9Q",
-      "historyRef": "history/82c50acede14.json",
-      "historyCount": 3,
-      "lastSungAt": 20260814
-    },
-    {
       "artist": "Vaundy",
       "title": "怪獣の花唄",
       "kind": "ショート",
@@ -4956,18 +5196,6 @@
       "date8": 20260527,
       "rowId": "東京事変|osca|歌枠|https://www.youtube.com/watch?v=E02b7QxYr8w&t=3165s",
       "historyRef": "history/546244e8a5f5.json",
-      "historyCount": 1,
-      "lastSungAt": 20260527
-    },
-    {
-      "artist": "東京事変",
-      "title": "メトロ",
-      "kind": "歌枠",
-      "dText": "20260527 【#歌枠 】椎名林檎縛り🍎歌枠🍎【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=E02b7QxYr8w&t=3975s",
-      "date8": 20260527,
-      "rowId": "東京事変|メトロ|歌枠|https://www.youtube.com/watch?v=E02b7QxYr8w&t=3975s",
-      "historyRef": "history/09212b1477f3.json",
       "historyCount": 1,
       "lastSungAt": 20260527
     },
@@ -5189,18 +5417,6 @@
     },
     {
       "artist": "藤原さくら",
-      "title": "「かわいい」",
-      "kind": "歌枠",
-      "dText": "20260521 【#歌枠 】深夜に静かな歌枠・落ち着いた曲/椎名林檎の曲🌸【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=5UeDjTz3-08&t=1154s",
-      "date8": 20260521,
-      "rowId": "藤原さくら|「かわいい」|歌枠|https://www.youtube.com/watch?v=5UeDjTz3-08&t=1154s",
-      "historyRef": "history/cd41b1fc756e.json",
-      "historyCount": 1,
-      "lastSungAt": 20260521
-    },
-    {
-      "artist": "藤原さくら",
       "title": "かわいい",
       "kind": "ショート",
       "dText": "20260519 【かわいいは言われるとうれしい】「かわいい」/藤原さくら #歌ってみた #karaoke #歌枠 #かわいい",
@@ -5270,18 +5486,6 @@
       "historyRef": "history/cfeff1bbc56c.json",
       "historyCount": 6,
       "lastSungAt": 20251215
-    },
-    {
-      "artist": "ナナホシ管弦楽団",
-      "title": "抜錨",
-      "kind": "歌枠",
-      "dText": "20260516 【#歌枠 】機材トラブルによる遅延がすごい歌枠🌸【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=uqZQlbE6Xyo&t=4668s",
-      "date8": 20260516,
-      "rowId": "ナナホシ管弦楽団|抜錨|歌枠|https://www.youtube.com/watch?v=uqZQlbE6Xyo&t=4668s",
-      "historyRef": "history/5fefbaf551f4.json",
-      "historyCount": 14,
-      "lastSungAt": 20251230
     },
     {
       "artist": "椎名林檎",
@@ -5762,18 +5966,6 @@
       "historyRef": "history/b2f94832db1c.json",
       "historyCount": 5,
       "lastSungAt": 20260323
-    },
-    {
-      "artist": "相対性理論",
-      "title": "ミス・パラレルワールド",
-      "kind": "歌枠",
-      "dText": "20260429 【#歌枠 】歌枠🌟のんびり歌うよ 初見さんも大歓迎🌸【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=4tO8JAr_qJM&t=4026s",
-      "date8": 20260429,
-      "rowId": "相対性理論|ミス・パラレルワールド|歌枠|https://www.youtube.com/watch?v=4tO8JAr_qJM&t=4026s",
-      "historyRef": "history/066f98fc92a3.json",
-      "historyCount": 3,
-      "lastSungAt": 20251118
     },
     {
       "artist": "椎名林檎",
@@ -6257,18 +6449,6 @@
     },
     {
       "artist": "ヨルシカ",
-      "title": "だから僕は音楽を辞めた",
-      "kind": "歌枠",
-      "dText": "20260401 【#歌枠 】お昼の歌枠🌟初見さんも大歓迎🌸4月ものんびり歌うよ 【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=zMpYUnXz54k&t=10690s",
-      "date8": 20260401,
-      "rowId": "ヨルシカ|だから僕は音楽を辞めた|歌枠|https://www.youtube.com/watch?v=zMpYUnXz54k&t=10690s",
-      "historyRef": "history/3725fa0acea1.json",
-      "historyCount": 4,
-      "lastSungAt": 20260204
-    },
-    {
-      "artist": "ヨルシカ",
       "title": "言って",
       "kind": "歌枠",
       "dText": "20260401 【#歌枠 】お昼の歌枠🌟初見さんも大歓迎🌸4月ものんびり歌うよ 【#新人vtuber #作業用bgm 】",
@@ -6398,30 +6578,6 @@
       "historyRef": "history/0c0603516e1d.json",
       "historyCount": 2,
       "lastSungAt": 20250816
-    },
-    {
-      "artist": "桜高軽音部",
-      "title": "Don't say \"lazy\"",
-      "kind": "歌枠",
-      "dText": "20260326 【#歌枠 】昼の歌枠🌟楽しく歌います⚛️🌐かさねさんきろへるつ 【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=kGvlLfFiqVY&t=4518s",
-      "date8": 20260326,
-      "rowId": "桜高軽音部|don't say \"lazy\"|歌枠|https://www.youtube.com/watch?v=kGvlLfFiqVY&t=4518s",
-      "historyRef": "history/d32cf20e9ee8.json",
-      "historyCount": 1,
-      "lastSungAt": 20260309
-    },
-    {
-      "artist": "星街すいせい",
-      "title": "Stellar Stellar",
-      "kind": "歌枠",
-      "dText": "20260326 【#歌枠 】昼の歌枠🌟楽しく歌います⚛️🌐かさねさんきろへるつ 【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=kGvlLfFiqVY&t=1780s",
-      "date8": 20260326,
-      "rowId": "星街すいせい|stellar stellar|歌枠|https://www.youtube.com/watch?v=kGvlLfFiqVY&t=1780s",
-      "historyRef": "history/cd97878146de.json",
-      "historyCount": 4,
-      "lastSungAt": 20260130
     },
     {
       "artist": "muque",
@@ -6602,18 +6758,6 @@
       "historyRef": "history/f589823246be.json",
       "historyCount": 1,
       "lastSungAt": 20260317
-    },
-    {
-      "artist": "れるりり",
-      "title": "ヤミタイガール",
-      "kind": "歌枠",
-      "dText": "20260316 【#歌枠 】昼の歌枠🌟楽しく歌います⚛️🌐かさねさんきろへるつ 【#新人vtuber #作業用bgm 】",
-      "dUrl": "https://www.youtube.com/watch?v=x5BV86bUdvo&t=828s",
-      "date8": 20260316,
-      "rowId": "れるりり|ヤミタイガール|歌枠|https://www.youtube.com/watch?v=x5BV86bUdvo&t=828s",
-      "historyRef": "history/84aa0a2bda5a.json",
-      "historyCount": 3,
-      "lastSungAt": 20251230
     },
     {
       "artist": "天使電影",
@@ -6977,18 +7121,6 @@
     },
     {
       "artist": "すりぃ",
-      "title": "エゴロック",
-      "kind": "歌枠",
-      "dText": "20260130 【#歌枠 #karaoke 】明日は歌枠リレー！練習するよ♪初見歓迎🌟⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
-      "dUrl": "https://www.youtube.com/watch?v=U1U2ORADv1w&t=3232s",
-      "date8": 20260130,
-      "rowId": "すりぃ|エゴロック|歌枠|https://www.youtube.com/watch?v=U1U2ORADv1w&t=3232s",
-      "historyRef": "history/ed7ebdcade83.json",
-      "historyCount": 2,
-      "lastSungAt": 20250913
-    },
-    {
-      "artist": "すりぃ",
       "title": "ジブラ",
       "kind": "歌枠",
       "dText": "20260130 【#歌枠 #karaoke 】明日は歌枠リレー！練習するよ♪初見歓迎🌟⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
@@ -7240,18 +7372,6 @@
       "lastSungAt": 20251215
     },
     {
-      "artist": "ヨルシカ",
-      "title": "強盗と花束",
-      "kind": "歌枠",
-      "dText": "20260110 【#歌枠 #耐久配信 】高評価100耐久！初見歓迎🌟楽しく歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
-      "dUrl": "https://www.youtube.com/watch?v=nQ-sjDsJrjw&t=422s",
-      "date8": 20260110,
-      "rowId": "ヨルシカ|強盗と花束|歌枠|https://www.youtube.com/watch?v=nQ-sjDsJrjw&t=422s",
-      "historyRef": "history/09c1acff0869.json",
-      "historyCount": 1,
-      "lastSungAt": 20251218
-    },
-    {
       "artist": "ぬゆり",
       "title": "プロトディスコ",
       "kind": "ショート",
@@ -7423,34 +7543,22 @@
       "artist": "BUMP OF CHICKEN",
       "title": "車輪の唄",
       "kind": "歌枠",
-      "dText": "20251222 【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
-      "dUrl": "https://www.youtube.com/watch?v=GDn01RpX_6E&t=2274s",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=2274s",
       "date8": 20251222,
-      "rowId": "bump of chicken|車輪の唄|歌枠|https://www.youtube.com/watch?v=GDn01RpX_6E&t=2274s",
+      "rowId": "bump of chicken|車輪の唄|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=2274s",
       "historyRef": "history/13eb6e37fbb4.json",
       "historyCount": 1,
       "lastSungAt": 20251222
     },
     {
-      "artist": "ずっと真夜中でいいのに。",
-      "title": "残機",
-      "kind": "歌枠",
-      "dText": "20251222 【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
-      "dUrl": "https://www.youtube.com/watch?v=GDn01RpX_6E&t=6028s",
-      "date8": 20251222,
-      "rowId": "ずっと真夜中でいいのに。|残機|歌枠|https://www.youtube.com/watch?v=GDn01RpX_6E&t=6028s",
-      "historyRef": "history/030a4c213c8c.json",
-      "historyCount": 6,
-      "lastSungAt": 20251212
-    },
-    {
       "artist": "広瀬香美",
       "title": "ロマンスの神様",
       "kind": "歌枠",
-      "dText": "20251222 【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
-      "dUrl": "https://www.youtube.com/watch?v=GDn01RpX_6E&t=4802s",
+      "dText": "20251222【#歌枠 昼の部】初見歓迎 1曲だけでも聴いていって🌟午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=4802s",
       "date8": 20251222,
-      "rowId": "広瀬香美|ロマンスの神様|歌枠|https://www.youtube.com/watch?v=GDn01RpX_6E&t=4802s",
+      "rowId": "広瀬香美|ロマンスの神様|歌枠|https://www.youtube.com/watch?v=B5e6_1b8FZ4&t=4802s",
       "historyRef": "history/7732a365d497.json",
       "historyCount": 1,
       "lastSungAt": 20251222
@@ -7478,18 +7586,6 @@
       "historyRef": "history/197c384b5f45.json",
       "historyCount": 1,
       "lastSungAt": 20251212
-    },
-    {
-      "artist": "ヨルシカ",
-      "title": "ヒッチコック",
-      "kind": "歌枠",
-      "dText": "20251215【#歌枠 昼の部】お昼の歌枠🌟歌枠リレーに向けて午後からのんびり歌います⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
-      "dUrl": "https://www.youtube.com/watch?v=0L18xgwkCaY&t=1171s",
-      "date8": 20251215,
-      "rowId": "ヨルシカ|ヒッチコック|歌枠|https://www.youtube.com/watch?v=0L18xgwkCaY&t=1171s",
-      "historyRef": "history/ffe84c9e4cbd.json",
-      "historyCount": 1,
-      "lastSungAt": 20251215
     },
     {
       "artist": "BoA",
@@ -8560,6 +8656,6 @@
       "lastSungAt": 20260926
     }
   ],
-  "total": 713,
-  "matched": 713
+  "total": 721,
+  "matched": 721
 }
