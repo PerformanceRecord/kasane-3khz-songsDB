@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "archive",
-  "fetchedAt": "2026-12-15T17:27:13.078Z",
+  "fetchedAt": "2026-12-16T10:29:52.000Z",
   "rows": [
     {
       "artist": "ツミキ",
@@ -14064,6 +14064,16 @@
       "historyKey": "ジミーサムp|calc."
     },
     {
+      "artist": "すりぃ",
+      "title": "エゴロック",
+      "kind": "歌枠",
+      "dText": "20260130 【#歌枠 #karaoke 】明日は歌枠リレー！練習するよ♪初見歓迎🌟⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=U1U2ORADv1w&t=3232s",
+      "date8": 20260130,
+      "rowId": "すりぃ|エゴロック|歌枠|https://www.youtube.com/watch?v=U1U2ORADv1w&t=3232s",
+      "historyKey": "すりぃ|エゴロック"
+    },
+    {
       "artist": "みきとP",
       "title": "少女レイ",
       "kind": "歌枠",
@@ -15494,6 +15504,16 @@
       "historyKey": "ヨルシカ|パレード"
     },
     {
+      "artist": "れるりり",
+      "title": "ヤミタイガール",
+      "kind": "歌枠",
+      "dText": "20260316 【#歌枠 】昼の歌枠🌟楽しく歌います⚛️🌐かさねさんきろへるつ 【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=x5BV86bUdvo&t=828s",
+      "date8": 20260316,
+      "rowId": "れるりり|ヤミタイガール|歌枠|https://www.youtube.com/watch?v=x5BV86bUdvo&t=828s",
+      "historyKey": "れるりり|ヤミタイガール"
+    },
+    {
       "artist": "中島美嘉",
       "title": "桜色舞うころ",
       "kind": "歌枠",
@@ -15954,6 +15974,26 @@
       "historyKey": "放課後ティータイム|ふわふわ時間"
     },
     {
+      "artist": "星街すいせい",
+      "title": "Stellar Stellar",
+      "kind": "歌枠",
+      "dText": "20260326 【#歌枠 】昼の歌枠🌟楽しく歌います⚛️🌐かさねさんきろへるつ 【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=kGvlLfFiqVY&t=1780s",
+      "date8": 20260326,
+      "rowId": "星街すいせい|stellar stellar|歌枠|https://www.youtube.com/watch?v=kGvlLfFiqVY&t=1780s",
+      "historyKey": "星街すいせい|stellar stellar"
+    },
+    {
+      "artist": "桜高軽音部",
+      "title": "Don't say \"lazy\"",
+      "kind": "歌枠",
+      "dText": "20260326 【#歌枠 】昼の歌枠🌟楽しく歌います⚛️🌐かさねさんきろへるつ 【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=kGvlLfFiqVY&t=4518s",
+      "date8": 20260326,
+      "rowId": "桜高軽音部|don't say \"lazy\"|歌枠|https://www.youtube.com/watch?v=kGvlLfFiqVY&t=4518s",
+      "historyKey": "桜高軽音部|don't say \"lazy\""
+    },
+    {
       "artist": "椎名林檎",
       "title": "おだいじに",
       "kind": "歌枠",
@@ -16152,6 +16192,16 @@
       "date8": 20260401,
       "rowId": "yoasobi|アイドル|歌枠|https://www.youtube.com/watch?v=zMpYUnXz54k&t=9095s",
       "historyKey": "yoasobi|アイドル"
+    },
+    {
+      "artist": "ヨルシカ",
+      "title": "だから僕は音楽を辞めた",
+      "kind": "歌枠",
+      "dText": "20260401 【#歌枠 】お昼の歌枠🌟初見さんも大歓迎🌸4月ものんびり歌うよ 【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=zMpYUnXz54k&t=10690s",
+      "date8": 20260401,
+      "rowId": "ヨルシカ|だから僕は音楽を辞めた|歌枠|https://www.youtube.com/watch?v=zMpYUnXz54k&t=10690s",
+      "historyKey": "ヨルシカ|だから僕は音楽を辞めた"
     },
     {
       "artist": "ヨルシカ",
@@ -19404,6 +19454,6 @@
       "historyKey": "aimer|カタオモイ"
     }
   ],
-  "total": 1940,
-  "matched": 1940
+  "total": 1945,
+  "matched": 1945
 }
