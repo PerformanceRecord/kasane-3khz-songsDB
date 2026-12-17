@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "songs",
-  "fetchedAt": "2026-12-16T10:29:42.834Z",
+  "fetchedAt": "2026-12-17T03:48:01.117Z",
   "rows": [
     {
       "artist": "9Lana",
@@ -24,8 +24,8 @@
       "date8": 20261211,
       "rowId": "hakubi|twilight|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=3353s",
       "historyRef": "history/4d1581d8dc85.json",
-      "historyCount": 5,
-      "lastSungAt": 20260511
+      "historyCount": 6,
+      "lastSungAt": 20260622
     },
     {
       "artist": "HANA",
@@ -48,8 +48,8 @@
       "date8": 20261211,
       "rowId": "maisondes|ヨワネハキ|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=2171s",
       "historyRef": "history/63053d2616c4.json",
-      "historyCount": 3,
-      "lastSungAt": 20260121
+      "historyCount": 4,
+      "lastSungAt": 20260716
     },
     {
       "artist": "カヒミ・カリィ",
@@ -204,8 +204,8 @@
       "date8": 20261207,
       "rowId": "beat crusaders|moon on the water|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=457s",
       "historyRef": "history/ca0a1c665c7d.json",
-      "historyCount": 5,
-      "lastSungAt": 20260616
+      "historyCount": 6,
+      "lastSungAt": 20260817
     },
     {
       "artist": "EGO-WRAPPIN'",
@@ -216,8 +216,8 @@
       "date8": 20261207,
       "rowId": "ego-wrappin'|くちばしにチェリー|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4984s",
       "historyRef": "history/72a4f25dd1e3.json",
-      "historyCount": 4,
-      "lastSungAt": 20260716
+      "historyCount": 5,
+      "lastSungAt": 20260824
     },
     {
       "artist": "YOASOBI",
@@ -276,8 +276,8 @@
       "date8": 20261207,
       "rowId": "ヨルシカ|雨晴るる|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4010s",
       "historyRef": "history/f6c4bfc337eb.json",
-      "historyCount": 2,
-      "lastSungAt": 20260521
+      "historyCount": 3,
+      "lastSungAt": 20260713
     },
     {
       "artist": "花彩音_3kHz",
@@ -288,7 +288,7 @@
       "date8": 20261207,
       "rowId": "花彩音_3khz|あめのうた|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4258s",
       "historyRef": "history/82c50acede14.json",
-      "historyCount": 3,
+      "historyCount": 4,
       "lastSungAt": 20260814
     },
     {
@@ -300,8 +300,8 @@
       "date8": 20261207,
       "rowId": "星街すいせい|caramel pain|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=2987s",
       "historyRef": "history/8a21b22105e7.json",
-      "historyCount": 11,
-      "lastSungAt": 20260513
+      "historyCount": 12,
+      "lastSungAt": 20260814
     },
     {
       "artist": "星街すいせい",
@@ -324,8 +324,8 @@
       "date8": 20261207,
       "rowId": "千石撫子(花澤香菜)|恋愛サーキュレーション|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=1835s",
       "historyRef": "history/a543d09a10b9.json",
-      "historyCount": 3,
-      "lastSungAt": 20250909
+      "historyCount": 4,
+      "lastSungAt": 20260817
     },
     {
       "artist": "椎名林檎",
@@ -348,8 +348,8 @@
       "date8": 20261207,
       "rowId": "冨岡愛|グッドバイバイ|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=30s",
       "historyRef": "history/b4e9283f965d.json",
-      "historyCount": 2,
-      "lastSungAt": 20260812
+      "historyCount": 3,
+      "lastSungAt": 20260817
     },
     {
       "artist": "矢井田瞳",
@@ -360,8 +360,8 @@
       "date8": 20261207,
       "rowId": "矢井田瞳|life's like a love song|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=1388s",
       "historyRef": "history/ae680682244f.json",
-      "historyCount": 4,
-      "lastSungAt": 20251201
+      "historyCount": 5,
+      "lastSungAt": 20260616
     },
     {
       "artist": "緑黄色社会",
@@ -480,8 +480,8 @@
       "date8": 20261204,
       "rowId": "ナナホシ管弦楽団|抜錨|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=6551s",
       "historyRef": "history/5fefbaf551f4.json",
-      "historyCount": 14,
-      "lastSungAt": 20251230
+      "historyCount": 15,
+      "lastSungAt": 20260516
     },
     {
       "artist": "ヨルシカ",
@@ -540,8 +540,8 @@
       "date8": 20261204,
       "rowId": "相対性理論|ミス・パラレルワールド|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=2301s",
       "historyRef": "history/066f98fc92a3.json",
-      "historyCount": 3,
-      "lastSungAt": 20251118
+      "historyCount": 4,
+      "lastSungAt": 20260429
     },
     {
       "artist": "東京事変",
@@ -565,7 +565,7 @@
       "rowId": "東京事変|メトロ|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=4279s",
       "historyRef": "history/09212b1477f3.json",
       "historyCount": 1,
-      "lastSungAt": 20261204
+      "lastSungAt": 20260527
     },
     {
       "artist": "藤原さくら",
@@ -588,8 +588,8 @@
       "date8": 20261204,
       "rowId": "米津玄師|iris out|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=5515s",
       "historyRef": "history/6fa2da9927c1.json",
-      "historyCount": 15,
-      "lastSungAt": 20260610
+      "historyCount": 16,
+      "lastSungAt": 20260814
     },
     {
       "artist": "絢香 歌ってみた",

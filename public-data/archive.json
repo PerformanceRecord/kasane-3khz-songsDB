@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "archive",
-  "fetchedAt": "2026-12-16T10:29:52.000Z",
+  "fetchedAt": "2026-12-17T03:48:19.364Z",
   "rows": [
     {
       "artist": "ツミキ",
@@ -16834,6 +16834,16 @@
       "historyKey": "友成空|鬼ノ宴"
     },
     {
+      "artist": "相対性理論",
+      "title": "ミス・パラレルワールド",
+      "kind": "歌枠",
+      "dText": "20260429 【#歌枠 】歌枠🌟のんびり歌うよ 初見さんも大歓迎🌸【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=4tO8JAr_qJM&t=4026s",
+      "date8": 20260429,
+      "rowId": "相対性理論|ミス・パラレルワールド|歌枠|https://www.youtube.com/watch?v=4tO8JAr_qJM&t=4026s",
+      "historyKey": "相対性理論|ミス・パラレルワールド"
+    },
+    {
       "artist": "LOVE PSYCHEDELICO",
       "title": "last smile",
       "kind": "ショート",
@@ -17134,6 +17144,16 @@
       "historyKey": "ちゃんみな|ハレンチ"
     },
     {
+      "artist": "ナナホシ管弦楽団",
+      "title": "抜錨",
+      "kind": "歌枠",
+      "dText": "20260516 【#歌枠 】機材トラブルによる遅延がすごい歌枠🌸【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=uqZQlbE6Xyo&t=4668s",
+      "date8": 20260516,
+      "rowId": "ナナホシ管弦楽団|抜錨|歌枠|https://www.youtube.com/watch?v=uqZQlbE6Xyo&t=4668s",
+      "historyKey": "ナナホシ管弦楽団|抜錨"
+    },
+    {
       "artist": "東京事変",
       "title": "入水願い",
       "kind": "歌枠",
@@ -17417,7 +17437,7 @@
       "artist": "藤原さくら",
       "title": "「かわいい」",
       "kind": "歌枠",
-      "dText": "20260521 【#歌枠 】深夜に静かな歌枠🌸【#新人vtuber #作業用bgm 】",
+      "dText": "20260521 【#歌枠 】深夜に静かな歌枠・落ち着いた曲/椎名林檎の曲🌸【#新人vtuber #作業用bgm 】",
       "dUrl": "https://www.youtube.com/watch?v=5UeDjTz3-08&t=1154s",
       "date8": 20260521,
       "rowId": "藤原さくら|「かわいい」|歌枠|https://www.youtube.com/watch?v=5UeDjTz3-08&t=1154s",
@@ -17555,6 +17575,16 @@
     },
     {
       "artist": "東京事変",
+      "title": "メトロ",
+      "kind": "歌枠",
+      "dText": "20260527 【#歌枠 】椎名林檎縛り🍎歌枠🍎【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=E02b7QxYr8w&t=3975s",
+      "date8": 20260527,
+      "rowId": "東京事変|メトロ|歌枠|https://www.youtube.com/watch?v=E02b7QxYr8w&t=3975s",
+      "historyKey": "東京事変|メトロ"
+    },
+    {
+      "artist": "東京事変",
       "title": "絶体絶命",
       "kind": "歌枠",
       "dText": "20260527 【#歌枠 】椎名林檎縛り🍎歌枠🍎【#新人vtuber #作業用bgm 】",
@@ -17642,6 +17672,16 @@
       "date8": 20260527,
       "rowId": "椎名林檎|自由へ道連れ|歌枠|https://www.youtube.com/watch?v=E02b7QxYr8w&t=1128s",
       "historyKey": "椎名林檎|自由へ道連れ"
+    },
+    {
+      "artist": "花彩音_3kHz",
+      "title": "あめのうた",
+      "kind": "ショート",
+      "dText": "20260609 【梅雨なので雨の曲を作りました】 あめのうた /花彩音_3kHz #雨 #オリジナル曲 #新人vtuber",
+      "dUrl": "https://www.youtube.com/watch?v=ttteSuAGL9Q",
+      "date8": 20260609,
+      "rowId": "花彩音_3khz|あめのうた|ショート|https://www.youtube.com/watch?v=ttteSuAGL9Q",
+      "historyKey": "花彩音_3khz|あめのうた"
     },
     {
       "artist": "Ado",
@@ -17934,6 +17974,16 @@
       "historyKey": "手嶌葵|明日への手紙"
     },
     {
+      "artist": "矢井田瞳",
+      "title": "Life's Like A Love Song",
+      "kind": "歌枠",
+      "dText": "20260616 【#歌枠 】深夜にチルな歌枠⚛️🌐初見さんROM歓迎🌸花彩音_3kHz【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=domKgZ9vAj8&t=2959s",
+      "date8": 20260616,
+      "rowId": "矢井田瞳|life's like a love song|歌枠|https://www.youtube.com/watch?v=domKgZ9vAj8&t=2959s",
+      "historyKey": "矢井田瞳|life's like a love song"
+    },
+    {
       "artist": "花彩音_3kHz",
       "title": "あめのうた",
       "kind": "歌枠",
@@ -17962,6 +18012,16 @@
       "date8": 20260621,
       "rowId": "倖田來未 feat.soulhead|d.d.d.|ショート|https://www.youtube.com/watch?v=pdm5Kd4WEy0",
       "historyKey": "倖田來未 feat.soulhead|d.d.d."
+    },
+    {
+      "artist": "Hakubi",
+      "title": "Twilight",
+      "kind": "歌枠",
+      "dText": "20260622 【#歌枠 】月曜にチルな歌枠⚛️🌐初見さんROM歓迎🌸花彩音_3kHz【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=B3ICS3xhgB4&t=2417s",
+      "date8": 20260622,
+      "rowId": "hakubi|twilight|歌枠|https://www.youtube.com/watch?v=B3ICS3xhgB4&t=2417s",
+      "historyKey": "hakubi|twilight"
     },
     {
       "artist": "imase",
@@ -18214,6 +18274,16 @@
       "historyKey": "ヨルシカ|心に穴が空いた"
     },
     {
+      "artist": "ヨルシカ",
+      "title": "雨晴るる",
+      "kind": "歌枠",
+      "dText": "20260713 【#歌枠 】月曜の青春パンクな歌枠⚛️🌐初見さんROM歓迎🌸花彩音_3kHz【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=vpLO3OcLw7g&t=5401s",
+      "date8": 20260713,
+      "rowId": "ヨルシカ|雨晴るる|歌枠|https://www.youtube.com/watch?v=vpLO3OcLw7g&t=5401s",
+      "historyKey": "ヨルシカ|雨晴るる"
+    },
+    {
       "artist": "宇多田ヒカル",
       "title": "For You",
       "kind": "歌枠",
@@ -18272,6 +18342,16 @@
       "date8": 20260716,
       "rowId": "maisondes|トウキョウ・シャンディ・ランデヴ|歌枠|https://www.youtube.com/watch?v=ko-7BdZ98NQ&t=7336s",
       "historyKey": "maisondes|トウキョウ・シャンディ・ランデヴ"
+    },
+    {
+      "artist": "MAISONdes",
+      "title": "ヨワネハキ",
+      "kind": "歌枠",
+      "dText": "20260716 【#歌枠 】作業BGMにどうぞ・のんびり歌枠⚛️🌐初見さんROM歓迎🌸花彩音_3kHz【#新人vtuber #作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=ko-7BdZ98NQ&t=4509s",
+      "date8": 20260716,
+      "rowId": "maisondes|ヨワネハキ|歌枠|https://www.youtube.com/watch?v=ko-7BdZ98NQ&t=4509s",
+      "historyKey": "maisondes|ヨワネハキ"
     },
     {
       "artist": "サカナクション",
@@ -18724,6 +18804,16 @@
       "historyKey": "ヨルシカ|雨とカプチーノ"
     },
     {
+      "artist": "星街すいせい",
+      "title": "Caramel Pain",
+      "kind": "歌枠",
+      "dText": "20260814 【#歌枠 】今週もお疲れ様です🌟元気に歌います⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=AiTSof6Q6hg&t=2220s",
+      "date8": 20260814,
+      "rowId": "星街すいせい|caramel pain|歌枠|https://www.youtube.com/watch?v=AiTSof6Q6hg&t=2220s",
+      "historyKey": "星街すいせい|caramel pain"
+    },
+    {
       "artist": "東京事変",
       "title": "私生活",
       "kind": "歌枠",
@@ -18732,6 +18822,16 @@
       "date8": 20260814,
       "rowId": "東京事変|私生活|歌枠|https://www.youtube.com/watch?v=AiTSof6Q6hg&t=5661s",
       "historyKey": "東京事変|私生活"
+    },
+    {
+      "artist": "米津玄師",
+      "title": "IRIS OUT",
+      "kind": "歌枠",
+      "dText": "20260814 【#歌枠 】今週もお疲れ様です🌟元気に歌います⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=AiTSof6Q6hg&t=2552s",
+      "date8": 20260814,
+      "rowId": "米津玄師|iris out|歌枠|https://www.youtube.com/watch?v=AiTSof6Q6hg&t=2552s",
+      "historyKey": "米津玄師|iris out"
     },
     {
       "artist": "花彩音_3kHz",
@@ -18752,6 +18852,16 @@
       "date8": 20260814,
       "rowId": "花彩音_3khz|天井のうた|歌枠|https://www.youtube.com/watch?v=AiTSof6Q6hg&t=6766s",
       "historyKey": "花彩音_3khz|天井のうた"
+    },
+    {
+      "artist": "BEAT CRUSADERS",
+      "title": "Moon On The Water",
+      "kind": "歌枠",
+      "dText": "20260817 【#歌枠 】月用の夜に元気に歌います⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=cVzXs_wJjd8&t=6792s",
+      "date8": 20260817,
+      "rowId": "beat crusaders|moon on the water|歌枠|https://www.youtube.com/watch?v=cVzXs_wJjd8&t=6792s",
+      "historyKey": "beat crusaders|moon on the water"
     },
     {
       "artist": "GO!GO!7188",
@@ -18792,6 +18902,26 @@
       "date8": 20260817,
       "rowId": "ヨルシカ|櫂|歌枠|https://www.youtube.com/watch?v=cVzXs_wJjd8&t=5718s",
       "historyKey": "ヨルシカ|櫂"
+    },
+    {
+      "artist": "冨岡愛",
+      "title": "グッドバイバイ",
+      "kind": "歌枠",
+      "dText": "20260817 【#歌枠 】月用の夜に元気に歌います⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=cVzXs_wJjd8&t=6037s",
+      "date8": 20260817,
+      "rowId": "冨岡愛|グッドバイバイ|歌枠|https://www.youtube.com/watch?v=cVzXs_wJjd8&t=6037s",
+      "historyKey": "冨岡愛|グッドバイバイ"
+    },
+    {
+      "artist": "千石撫子(花澤香菜)",
+      "title": "恋愛サーキュレーション",
+      "kind": "歌枠",
+      "dText": "20260817 【#歌枠 】月用の夜に元気に歌います⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=cVzXs_wJjd8&t=827s",
+      "date8": 20260817,
+      "rowId": "千石撫子(花澤香菜)|恋愛サーキュレーション|歌枠|https://www.youtube.com/watch?v=cVzXs_wJjd8&t=827s",
+      "historyKey": "千石撫子(花澤香菜)|恋愛サーキュレーション"
     },
     {
       "artist": "東京事変",
@@ -18842,6 +18972,16 @@
       "date8": 20260823,
       "rowId": "宇多田ヒカル|蹴っ飛ばせ!|歌枠|https://www.youtube.com/watch?v=i7KnVmYviEo&t=772s",
       "historyKey": "宇多田ヒカル|蹴っ飛ばせ！"
+    },
+    {
+      "artist": "EGO-WRAPPIN'",
+      "title": "くちばしにチェリー",
+      "kind": "歌枠",
+      "dText": "20260824 【#歌枠 】月曜の元気な歌枠⚛️作業BGMにどうぞ🌐🌸花彩音_3kHz【#作業用bgm 】",
+      "dUrl": "https://www.youtube.com/watch?v=9_y5QlSnMSs&t=5689s",
+      "date8": 20260824,
+      "rowId": "ego-wrappin'|くちばしにチェリー|歌枠|https://www.youtube.com/watch?v=9_y5QlSnMSs&t=5689s",
+      "historyKey": "ego-wrappin'|くちばしにチェリー"
     },
     {
       "artist": "wowaka",
@@ -19454,6 +19594,6 @@
       "historyKey": "aimer|カタオモイ"
     }
   ],
-  "total": 1945,
-  "matched": 1945
+  "total": 1959,
+  "matched": 1959
 }
