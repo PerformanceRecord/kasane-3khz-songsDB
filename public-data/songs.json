@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "songs",
-  "fetchedAt": "2026-12-17T03:48:01.117Z",
+  "fetchedAt": "2026-12-18T03:01:22.292Z",
   "rows": [
     {
       "artist": "9Lana",
@@ -12,8 +12,8 @@
       "date8": 20261211,
       "rowId": "9lana|game|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=1666s",
       "historyRef": "history/5aa639d5d6ba.json",
-      "historyCount": 1,
-      "lastSungAt": 20251023
+      "historyCount": 2,
+      "lastSungAt": 20261030
     },
     {
       "artist": "Hakubi",
@@ -36,8 +36,8 @@
       "date8": 20261211,
       "rowId": "hana|my body|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=2414s",
       "historyRef": "history/707940303774.json",
-      "historyCount": 1,
-      "lastSungAt": 20251124
+      "historyCount": 2,
+      "lastSungAt": 20261023
     },
     {
       "artist": "MAISONdes",
@@ -60,8 +60,8 @@
       "date8": 20261211,
       "rowId": "カヒミ・カリィ|ハミングがきこえる|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=3934s",
       "historyRef": "history/470af3bfefd5.json",
-      "historyCount": 1,
-      "lastSungAt": 20260906
+      "historyCount": 2,
+      "lastSungAt": 20260923
     },
     {
       "artist": "チョーキューメイ",
@@ -73,7 +73,7 @@
       "rowId": "チョーキューメイ|故のlove|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=1291s",
       "historyRef": "history/d4c261da9704.json",
       "historyCount": 1,
-      "lastSungAt": 20261211
+      "lastSungAt": 20261014
     },
     {
       "artist": "ヨルシカ",
@@ -144,8 +144,8 @@
       "date8": 20261211,
       "rowId": "東京事変|能動的三分間|歌枠|https://www.youtube.com/watch?v=LTJ2_wNTUK0&t=3699s",
       "historyRef": "history/e49e41bd6abb.json",
-      "historyCount": 13,
-      "lastSungAt": 20260517
+      "historyCount": 14,
+      "lastSungAt": 20260924
     },
     {
       "artist": "Ayumu Imazu",
@@ -180,8 +180,8 @@
       "date8": 20261207,
       "rowId": "9lana|balalaika(acoustic)|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=3307s",
       "historyRef": "history/55d183af4e0f.json",
-      "historyCount": 1,
-      "lastSungAt": 20250904
+      "historyCount": 2,
+      "lastSungAt": 20261007
     },
     {
       "artist": "9Lana",
@@ -193,7 +193,7 @@
       "rowId": "9lana|チンチロリズム|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=3629s",
       "historyRef": "history/72c2a22c267c.json",
       "historyCount": 1,
-      "lastSungAt": 20261207
+      "lastSungAt": 20261109
     },
     {
       "artist": "BEAT CRUSADERS",
@@ -228,8 +228,8 @@
       "date8": 20261207,
       "rowId": "yoasobi|夜に駆ける|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=2206s",
       "historyRef": "history/f9d2780600ae.json",
-      "historyCount": 2,
-      "lastSungAt": 20261113
+      "historyCount": 3,
+      "lastSungAt": 20261116
     },
     {
       "artist": "くじら",
@@ -241,7 +241,7 @@
       "rowId": "くじら|ねむるまち feat.yama|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=1127s",
       "historyRef": "history/409cbff0cac6.json",
       "historyCount": 1,
-      "lastSungAt": 20261207
+      "lastSungAt": 20261119
     },
     {
       "artist": "ずっと真夜中でいいのに。",
@@ -336,8 +336,8 @@
       "date8": 20261207,
       "rowId": "椎名林檎|17|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=751s",
       "historyRef": "history/85aa241ff10a.json",
-      "historyCount": 4,
-      "lastSungAt": 20260907
+      "historyCount": 5,
+      "lastSungAt": 20261030
     },
     {
       "artist": "冨岡愛",
@@ -372,8 +372,8 @@
       "date8": 20261207,
       "rowId": "緑黄色社会|花になって|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=4652s",
       "historyRef": "history/91cfc7d64443.json",
-      "historyCount": 10,
-      "lastSungAt": 20260610
+      "historyCount": 11,
+      "lastSungAt": 20260914
     },
     {
       "artist": "meiyo",
@@ -408,8 +408,8 @@
       "date8": 20261204,
       "rowId": "9lana|ネオラダイト|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=6068s",
       "historyRef": "history/9366c8dc6a12.json",
-      "historyCount": 2,
-      "lastSungAt": 20261007
+      "historyCount": 3,
+      "lastSungAt": 20261023
     },
     {
       "artist": "EGOIST",
@@ -421,7 +421,7 @@
       "rowId": "egoist|all alone with you|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=4760s",
       "historyRef": "history/3817cb1ca40a.json",
       "historyCount": 1,
-      "lastSungAt": 20261204
+      "lastSungAt": 20261203
     },
     {
       "artist": "meiyo",
@@ -492,8 +492,8 @@
       "date8": 20261204,
       "rowId": "ヨルシカ|パレード|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=2717s",
       "historyRef": "history/fe4e6082bc89.json",
-      "historyCount": 9,
-      "lastSungAt": 20260807
+      "historyCount": 10,
+      "lastSungAt": 20260924
     },
     {
       "artist": "ヨルシカ",
@@ -504,8 +504,8 @@
       "date8": 20261204,
       "rowId": "ヨルシカ|ブレーメン|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=3162s",
       "historyRef": "history/d9ec9551e4bd.json",
-      "historyCount": 4,
-      "lastSungAt": 20260807
+      "historyCount": 5,
+      "lastSungAt": 20261109
     },
     {
       "artist": "ヨルシカ",
@@ -516,8 +516,8 @@
       "date8": 20261204,
       "rowId": "ヨルシカ|櫂|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=7007s",
       "historyRef": "history/c5638a5c1133.json",
-      "historyCount": 3,
-      "lastSungAt": 20260817
+      "historyCount": 4,
+      "lastSungAt": 20260923
     },
     {
       "artist": "レキシ",
@@ -529,7 +529,7 @@
       "rowId": "レキシ|きらきら武士|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=3571s",
       "historyRef": "history/87aa0eb778c7.json",
       "historyCount": 1,
-      "lastSungAt": 20261204
+      "lastSungAt": 20261121
     },
     {
       "artist": "相対性理論",
@@ -552,8 +552,8 @@
       "date8": 20261204,
       "rowId": "東京事変|キラーチューン|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=4045s",
       "historyRef": "history/61a047e1ed27.json",
-      "historyCount": 10,
-      "lastSungAt": 20260817
+      "historyCount": 11,
+      "lastSungAt": 20261104
     },
     {
       "artist": "東京事変",
