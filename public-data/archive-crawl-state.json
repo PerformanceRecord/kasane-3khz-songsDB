@@ -1,10 +1,10 @@
 {
-  "cursorDate8": 0,
-  "cursorKey": "",
-  "batchSize": 280,
-  "wrapped": true,
+  "cursorDate8": 20250927,
+  "cursorKey": "ちゃんみな|ハレンチ|歌枠|https://www.youtube.com/watch?v=dFLxI4TdZ6U&t=517s",
+  "batchSize": 283,
+  "wrapped": false,
   "cycle": 24,
   "lastCycleCompletedAt": "2026-12-18T03:01:30.523Z",
-  "lastCollisionCount": 44,
-  "updatedAt": "2026-12-18T03:01:30.523Z"
+  "lastCollisionCount": 283,
+  "updatedAt": "2026-12-19T02:57:55.703Z"
 }
