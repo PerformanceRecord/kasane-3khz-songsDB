@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "songs",
-  "fetchedAt": "2026-12-22T04:43:56.233Z",
+  "fetchedAt": "2026-12-23T03:55:04.129Z",
   "rows": [
     {
       "artist": "EGOIST",
@@ -36,8 +36,8 @@
       "date8": 20261221,
       "rowId": "imase|night dancer|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=417s",
       "historyRef": "history/3900e5aade9b.json",
-      "historyCount": 1,
-      "lastSungAt": 20260622
+      "historyCount": 2,
+      "lastSungAt": 20260807
     },
     {
       "artist": "MISIA",
@@ -72,8 +72,8 @@
       "date8": 20261221,
       "rowId": "orangestar|回る空うさぎ|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=5970s",
       "historyRef": "history/1675c84bb76b.json",
-      "historyCount": 9,
-      "lastSungAt": 20260309
+      "historyCount": 10,
+      "lastSungAt": 20260923
     },
     {
       "artist": "wowaka",
@@ -84,8 +84,8 @@
       "date8": 20261221,
       "rowId": "wowaka|アンノウンマザーグース|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=2122s",
       "historyRef": "history/ac18776981d2.json",
-      "historyCount": 1,
-      "lastSungAt": 20260824
+      "historyCount": 2,
+      "lastSungAt": 20260923
     },
     {
       "artist": "YOASOBI",
@@ -120,8 +120,8 @@
       "date8": 20261221,
       "rowId": "かいりきベア|バグ|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=3052s",
       "historyRef": "history/94dfbef5580a.json",
-      "historyCount": 11,
-      "lastSungAt": 20260807
+      "historyCount": 12,
+      "lastSungAt": 20260923
     },
     {
       "artist": "バルーン (須田景凪)",
@@ -132,8 +132,8 @@
       "date8": 20261221,
       "rowId": "バルーン (須田景凪)|シャルル|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=1558s",
       "historyRef": "history/cda76206c5a7.json",
-      "historyCount": 9,
-      "lastSungAt": 20260610
+      "historyCount": 10,
+      "lastSungAt": 20260807
     },
     {
       "artist": "ピノキオピー",
@@ -156,8 +156,8 @@
       "date8": 20261221,
       "rowId": "ミルキィホームズ|正解はひとつ!じゃない!!|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=3399s",
       "historyRef": "history/3df5a2178f81.json",
-      "historyCount": 2,
-      "lastSungAt": 20260817
+      "historyCount": 3,
+      "lastSungAt": 20260914
     },
     {
       "artist": "一青窈",
@@ -241,7 +241,7 @@
       "rowId": "和楽器バンド|フォニイ|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=2481s",
       "historyRef": "history/c655851619cb.json",
       "historyCount": 1,
-      "lastSungAt": 20261221
+      "lastSungAt": 20260517
     },
     {
       "artist": "back number",
@@ -312,8 +312,8 @@
       "date8": 20261218,
       "rowId": "クリープハイプ|おやすみ泣き声、さよなら歌姫|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=5930s",
       "historyRef": "history/f7d58d4db135.json",
-      "historyCount": 2,
-      "lastSungAt": 20260413
+      "historyCount": 3,
+      "lastSungAt": 20260907
     },
     {
       "artist": "なとり",
@@ -324,8 +324,8 @@
       "date8": 20261218,
       "rowId": "なとり|overdose|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=1538s",
       "historyRef": "history/1dc67dbc2599.json",
-      "historyCount": 3,
-      "lastSungAt": 20251023
+      "historyCount": 4,
+      "lastSungAt": 20260424
     },
     {
       "artist": "ポリスピカデリー",
@@ -337,7 +337,7 @@
       "rowId": "ポリスピカデリー|アイニーク|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=939s",
       "historyRef": "history/2a59b65a6812.json",
       "historyCount": 1,
-      "lastSungAt": 20261218
+      "lastSungAt": 20260906
     },
     {
       "artist": "ヨルシカ",
@@ -348,8 +348,8 @@
       "date8": 20261218,
       "rowId": "ヨルシカ|花に亡霊|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=4124s",
       "historyRef": "history/c467714bfbea.json",
-      "historyCount": 3,
-      "lastSungAt": 20260228
+      "historyCount": 4,
+      "lastSungAt": 20260907
     },
     {
       "artist": "ランカ・リー (中島愛)",
@@ -384,8 +384,8 @@
       "date8": 20261218,
       "rowId": "崎山蒼志|燈|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=1185s",
       "historyRef": "history/8921e06029dd.json",
-      "historyCount": 1,
-      "lastSungAt": 20260727
+      "historyCount": 2,
+      "lastSungAt": 20260906
     },
     {
       "artist": "椎名林檎",
@@ -408,8 +408,8 @@
       "date8": 20261218,
       "rowId": "椎名林檎|虚言症|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=3779s",
       "historyRef": "history/16482c897784.json",
-      "historyCount": 4,
-      "lastSungAt": 20251218
+      "historyCount": 5,
+      "lastSungAt": 20260511
     },
     {
       "artist": "椎名林檎",
@@ -420,8 +420,8 @@
       "date8": 20261218,
       "rowId": "椎名林檎|夢のあと|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=6729s",
       "historyRef": "history/607c5765ca11.json",
-      "historyCount": 2,
-      "lastSungAt": 20260107
+      "historyCount": 3,
+      "lastSungAt": 20260511
     },
     {
       "artist": "東京事変",
@@ -444,8 +444,8 @@
       "date8": 20261218,
       "rowId": "東京事変|母国情緒|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=575s",
       "historyRef": "history/00f64d751d1c.json",
-      "historyCount": 3,
-      "lastSungAt": 20251206
+      "historyCount": 4,
+      "lastSungAt": 20260907
     },
     {
       "artist": "古川本舗",
