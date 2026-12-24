@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "archive",
-  "fetchedAt": "2026-12-23T03:55:13.633Z",
+  "fetchedAt": "2026-12-24T03:58:38.306Z",
   "rows": [
     {
       "artist": "ツミキ",
@@ -19474,6 +19474,16 @@
       "historyKey": "ヨルシカ|パレード"
     },
     {
+      "artist": "日向電工",
+      "title": "ブリキノダンス",
+      "kind": "歌枠",
+      "dText": "20260924 【#歌枠 】土日は歌枠リレーに出ます⚛️ココロに届く歌を練習します🌐🌸花彩音_3kHz【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=iGm-yM4lQtU&t=5254s",
+      "date8": 20260924,
+      "rowId": "日向電工|ブリキノダンス|歌枠|https://www.youtube.com/watch?v=iGm-yM4lQtU&t=5254s",
+      "historyKey": "日向電工|ブリキノダンス"
+    },
+    {
       "artist": "日食なつこ",
       "title": "水流のロック",
       "kind": "歌枠",
@@ -19492,6 +19502,16 @@
       "date8": 20260924,
       "rowId": "東京事変|能動的三分間|歌枠|https://www.youtube.com/watch?v=iGm-yM4lQtU&t=6400s",
       "historyKey": "東京事変|能動的三分間"
+    },
+    {
+      "artist": "椎名林檎",
+      "title": "丸ノ内サディスティック(EXPO Ver.)",
+      "kind": "歌枠",
+      "dText": "20260924 【#歌枠 】土日は歌枠リレーに出ます⚛️ココロに届く歌を練習します🌐🌸花彩音_3kHz【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=iGm-yM4lQtU&t=2681s",
+      "date8": 20260924,
+      "rowId": "椎名林檎|丸ノ内サディスティック(expo ver.)|歌枠|https://www.youtube.com/watch?v=iGm-yM4lQtU&t=2681s",
+      "historyKey": "椎名林檎|丸ノ内サディスティック(expo ver.)"
     },
     {
       "artist": "9lana",
@@ -19624,6 +19644,16 @@
       "historyKey": "deco*27|洗脳"
     },
     {
+      "artist": "Orangestar",
+      "title": "Alice in 冷凍庫",
+      "kind": "歌枠",
+      "dText": "20261007 【#歌枠 】平日の夜にゆっくり聴いてね⚛️🌐🌸花彩音_3kHz【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=XHBdDIuTiMs&t=4432s",
+      "date8": 20261007,
+      "rowId": "orangestar|alice in 冷凍庫|歌枠|https://www.youtube.com/watch?v=XHBdDIuTiMs&t=4432s",
+      "historyKey": "orangestar|alice in 冷凍庫"
+    },
+    {
       "artist": "椎名林檎",
       "title": "すべりだい",
       "kind": "歌枠",
@@ -19674,6 +19704,16 @@
       "historyKey": "チョーキューメイ|故のlove"
     },
     {
+      "artist": "ピノキオピー",
+      "title": "ノンブレス・オブリージュ",
+      "kind": "歌枠",
+      "dText": "20261014 【縦型】歌枠・タイトルが長い曲を歌います #vtuber #shorts",
+      "dUrl": "https://www.youtube.com/watch?v=3PNbk43tC3M&t=6031s",
+      "date8": 20261014,
+      "rowId": "ピノキオピー|ノンブレス・オブリージュ|歌枠|https://www.youtube.com/watch?v=3PNbk43tC3M&t=6031s",
+      "historyKey": "ピノキオピー|ノンブレス・オブリージュ"
+    },
+    {
       "artist": "ヨルシカ",
       "title": "老人と海",
       "kind": "歌枠",
@@ -19682,6 +19722,16 @@
       "date8": 20261014,
       "rowId": "ヨルシカ|老人と海|歌枠|https://www.youtube.com/watch?v=3PNbk43tC3M&t=1417s",
       "historyKey": "ヨルシカ|老人と海"
+    },
+    {
+      "artist": "東京事変",
+      "title": "私生活",
+      "kind": "歌枠",
+      "dText": "20261014 【縦型】歌枠・タイトルが長い曲を歌います #vtuber #shorts",
+      "dUrl": "https://www.youtube.com/watch?v=3PNbk43tC3M&t=3643s",
+      "date8": 20261014,
+      "rowId": "東京事変|私生活|歌枠|https://www.youtube.com/watch?v=3PNbk43tC3M&t=3643s",
+      "historyKey": "東京事変|私生活"
     },
     {
       "artist": "雨良",
@@ -19904,6 +19954,16 @@
       "historyKey": "yoasobi|祝福"
     },
     {
+      "artist": "Giga",
+      "title": "プレイ",
+      "kind": "歌枠",
+      "dText": "20261113 【#歌枠 】午後から元気に歌います🌸お昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=R7SzAO8cJZ0&t=1770s",
+      "date8": 20261113,
+      "rowId": "giga|プレイ|歌枠|https://www.youtube.com/watch?v=R7SzAO8cJZ0&t=1770s",
+      "historyKey": "giga|プレイ"
+    },
+    {
       "artist": "milet",
       "title": "us",
       "kind": "ショート",
@@ -19922,6 +19982,16 @@
       "date8": 20261113,
       "rowId": "yoasobi|夜に駆ける|歌枠|https://www.youtube.com/watch?v=R7SzAO8cJZ0&t=376s",
       "historyKey": "yoasobi|夜に駆ける"
+    },
+    {
+      "artist": "YOASOBI",
+      "title": "怪物",
+      "kind": "歌枠",
+      "dText": "20261113 【#歌枠 】午後から元気に歌います🌸お昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=R7SzAO8cJZ0&t=1133s",
+      "date8": 20261113,
+      "rowId": "yoasobi|怪物|歌枠|https://www.youtube.com/watch?v=R7SzAO8cJZ0&t=1133s",
+      "historyKey": "yoasobi|怪物"
     },
     {
       "artist": "Aimer",
@@ -19954,6 +20024,16 @@
       "historyKey": "くじら|ねむるまち feat.yama"
     },
     {
+      "artist": "YOASOBI",
+      "title": "祝福",
+      "kind": "歌枠",
+      "dText": "20261121 【#うたすきV大復活歌枠リレー】テンション爆上げ🔥最高に輝け✨🌐花彩音_3kHz【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=irX9v97WocY&t=669s",
+      "date8": 20261121,
+      "rowId": "yoasobi|祝福|歌枠|https://www.youtube.com/watch?v=irX9v97WocY&t=669s",
+      "historyKey": "yoasobi|祝福"
+    },
+    {
       "artist": "レキシ",
       "title": "きらきら武士",
       "kind": "歌枠",
@@ -19972,8 +20052,58 @@
       "date8": 20261203,
       "rowId": "egoist|all alone with you|ショート|https://www.youtube.com/watch?v=aKBlv1QMTRY",
       "historyKey": "egoist|all alone with you"
+    },
+    {
+      "artist": "EGOIST",
+      "title": "All Alone With You",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=4760s",
+      "date8": 20261204,
+      "rowId": "egoist|all alone with you|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=4760s",
+      "historyKey": "egoist|all alone with you"
+    },
+    {
+      "artist": "東京事変",
+      "title": "メトロ",
+      "kind": "歌枠",
+      "dText": "20261204 【#歌枠 】静かなお昼の歌枠⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=M7dViUNRYnM&t=4279s",
+      "date8": 20261204,
+      "rowId": "東京事変|メトロ|歌枠|https://www.youtube.com/watch?v=M7dViUNRYnM&t=4279s",
+      "historyKey": "東京事変|メトロ"
+    },
+    {
+      "artist": "Ariana Grande",
+      "title": "Santa Tell Me",
+      "kind": "ショート",
+      "dText": "20261207 Santa Tell Me / Ariana Grande 歌ってみた #shorts",
+      "dUrl": "https://www.youtube.com/watch?v=kFL6XlhZpoI",
+      "date8": 20261207,
+      "rowId": "ariana grande|santa tell me|ショート|https://www.youtube.com/watch?v=kFL6XlhZpoI",
+      "historyKey": "ariana grande|santa tell me"
+    },
+    {
+      "artist": "くじら",
+      "title": "ねむるまち feat.yama",
+      "kind": "歌枠",
+      "dText": "20261207 【#歌枠 】今週も元気に過ごそうね！⚛️🌐ROM歓迎【#vtuber 】",
+      "dUrl": "https://www.youtube.com/watch?v=xvrRhcGRgV8&t=1127s",
+      "date8": 20261207,
+      "rowId": "くじら|ねむるまち feat.yama|歌枠|https://www.youtube.com/watch?v=xvrRhcGRgV8&t=1127s",
+      "historyKey": "くじら|ねむるまち feat.yama"
+    },
+    {
+      "artist": "AKINO",
+      "title": "創聖のアクエリオン",
+      "kind": "ショート",
+      "dText": "20261217 有名なドパ曲歌ってみた「一万年と二千年前から愛してる」創聖のアクエリオン / AKINO #shorts",
+      "dUrl": "https://www.youtube.com/watch?v=GBR5fmtQUSo",
+      "date8": 20261217,
+      "rowId": "akino|創聖のアクエリオン|ショート|https://www.youtube.com/watch?v=GBR5fmtQUSo",
+      "historyKey": "akino|創聖のアクエリオン"
     }
   ],
-  "total": 1997,
-  "matched": 1997
+  "total": 2010,
+  "matched": 2010
 }

@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "songs",
-  "fetchedAt": "2026-12-23T03:55:04.129Z",
+  "fetchedAt": "2026-12-24T03:58:30.985Z",
   "rows": [
     {
       "artist": "EGOIST",
@@ -12,8 +12,8 @@
       "date8": 20261221,
       "rowId": "egoist|all alone with you|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=6814s",
       "historyRef": "history/3817cb1ca40a.json",
-      "historyCount": 1,
-      "lastSungAt": 20261203
+      "historyCount": 2,
+      "lastSungAt": 20261204
     },
     {
       "artist": "Giga",
@@ -24,8 +24,8 @@
       "date8": 20261221,
       "rowId": "giga|プレイ|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=3855s",
       "historyRef": "history/9ca2ecdcb84f.json",
-      "historyCount": 1,
-      "lastSungAt": 20261103
+      "historyCount": 2,
+      "lastSungAt": 20261113
     },
     {
       "artist": "imase",
@@ -97,7 +97,7 @@
       "rowId": "yoasobi|怪物|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=6559s",
       "historyRef": "history/68eea02ed38a.json",
       "historyCount": 1,
-      "lastSungAt": 20261221
+      "lastSungAt": 20261113
     },
     {
       "artist": "YOASOBI",
@@ -108,8 +108,8 @@
       "date8": 20261221,
       "rowId": "yoasobi|祝福|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=6213s",
       "historyRef": "history/82595a350ead.json",
-      "historyCount": 1,
-      "lastSungAt": 20261111
+      "historyCount": 2,
+      "lastSungAt": 20261121
     },
     {
       "artist": "かいりきベア",
@@ -144,7 +144,7 @@
       "date8": 20261221,
       "rowId": "ピノキオピー|ノンブレス・オブリージュ|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=5431s",
       "historyRef": "history/fcc4d3f092cc.json",
-      "historyCount": 11,
+      "historyCount": 12,
       "lastSungAt": 20261016
     },
     {
@@ -204,8 +204,8 @@
       "date8": 20261221,
       "rowId": "東京事変|私生活|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=1280s",
       "historyRef": "history/5af8f8781c36.json",
-      "historyCount": 8,
-      "lastSungAt": 20260814
+      "historyCount": 9,
+      "lastSungAt": 20261014
     },
     {
       "artist": "日向電工",
@@ -216,8 +216,8 @@
       "date8": 20261221,
       "rowId": "日向電工|ブリキノダンス|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=2837s",
       "historyRef": "history/bd756edc3802.json",
-      "historyCount": 5,
-      "lastSungAt": 20260713
+      "historyCount": 6,
+      "lastSungAt": 20260924
     },
     {
       "artist": "柊マグネタイト",
@@ -265,7 +265,7 @@
       "rowId": "ariana grande|santa tell me|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=6331s",
       "historyRef": "history/f75e981b47aa.json",
       "historyCount": 1,
-      "lastSungAt": 20261218
+      "lastSungAt": 20261207
     },
     {
       "artist": "Orangestar",
@@ -276,8 +276,8 @@
       "date8": 20261218,
       "rowId": "orangestar|alice in 冷凍庫|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=5461s",
       "historyRef": "history/b2f633f00384.json",
-      "historyCount": 12,
-      "lastSungAt": 20260309
+      "historyCount": 13,
+      "lastSungAt": 20261007
     },
     {
       "artist": "Yama",
@@ -300,8 +300,8 @@
       "date8": 20261218,
       "rowId": "くじら|ねむるまち feat.yama|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=1834s",
       "historyRef": "history/409cbff0cac6.json",
-      "historyCount": 1,
-      "lastSungAt": 20261119
+      "historyCount": 2,
+      "lastSungAt": 20261207
     },
     {
       "artist": "クリープハイプ",
@@ -396,8 +396,8 @@
       "date8": 20261218,
       "rowId": "椎名林檎|丸ノ内サディスティック(expo ver.)|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=2367s",
       "historyRef": "history/06791e8d1fae.json",
-      "historyCount": 7,
-      "lastSungAt": 20260507
+      "historyCount": 8,
+      "lastSungAt": 20260924
     },
     {
       "artist": "椎名林檎",
@@ -432,8 +432,8 @@
       "date8": 20261218,
       "rowId": "東京事変|メトロ|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=326s",
       "historyRef": "history/09212b1477f3.json",
-      "historyCount": 1,
-      "lastSungAt": 20260527
+      "historyCount": 2,
+      "lastSungAt": 20261204
     },
     {
       "artist": "東京事変",
@@ -2268,8 +2268,8 @@
       "date8": 20261023,
       "rowId": "akino|創聖のアクエリオン|歌枠|https://www.youtube.com/watch?v=GEQQpsdZZUM&t=2761s",
       "historyRef": "history/9c18863f27b7.json",
-      "historyCount": 1,
-      "lastSungAt": 20260424
+      "historyCount": 2,
+      "lastSungAt": 20261217
     },
     {
       "artist": "Azari",
