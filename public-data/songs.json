@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "songs",
-  "fetchedAt": "2026-12-24T03:58:30.985Z",
+  "fetchedAt": "2026-12-25T03:44:39.161Z",
   "rows": [
     {
       "artist": "EGOIST",
@@ -360,7 +360,7 @@
       "date8": 20261218,
       "rowId": "ランカ・リー (中島愛)|星間飛行|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=5188s",
       "historyRef": "history/8e7b035b0696.json",
-      "historyCount": 1,
+      "historyCount": 2,
       "lastSungAt": 20250929
     },
     {

@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "archive",
-  "fetchedAt": "2026-12-24T03:58:38.306Z",
+  "fetchedAt": "2026-12-25T03:44:46.467Z",
   "rows": [
     {
       "artist": "ツミキ",
@@ -3982,6 +3982,16 @@
       "date8": 20250919,
       "rowId": "ジミーサムp|calc.|歌枠|https://www.youtube.com/watch?v=YxuR3jxLX1o&t=677s",
       "historyKey": "ジミーサムp|calc."
+    },
+    {
+      "artist": "ランカ・リー (中島愛)",
+      "title": "星間飛行",
+      "kind": "歌枠",
+      "dText": "20250919【歌枠・昼の部】かわいい❤︎ラブソング多め⚛️🌐花彩音 3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=YxuR3jxLX1o&t=2282s",
+      "date8": 20250919,
+      "rowId": "ランカ・リー (中島愛)|星間飛行|歌枠|https://www.youtube.com/watch?v=YxuR3jxLX1o&t=2282s",
+      "historyKey": "ランカ・リー (中島愛)|星間飛行"
     },
     {
       "artist": "内緒のピアス",
@@ -20104,6 +20114,6 @@
       "historyKey": "akino|創聖のアクエリオン"
     }
   ],
-  "total": 2010,
-  "matched": 2010
+  "total": 2011,
+  "matched": 2011
 }
