@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "songs",
-  "fetchedAt": "2026-12-26T03:42:37.441Z",
+  "fetchedAt": "2026-12-27T03:15:08.412Z",
   "rows": [
     {
       "artist": "EGOIST",
@@ -48,8 +48,8 @@
       "date8": 20261221,
       "rowId": "misia|everything|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=4530s",
       "historyRef": "history/febcd7773744.json",
-      "historyCount": 6,
-      "lastSungAt": 20251206
+      "historyCount": 7,
+      "lastSungAt": 20260121
     },
     {
       "artist": "Orangestar",
@@ -180,8 +180,8 @@
       "date8": 20261221,
       "rowId": "広瀬香美|promise|歌枠|https://www.youtube.com/watch?v=TOP0I8Ih2MM&t=4999s",
       "historyRef": "history/4ab08c32d46a.json",
-      "historyCount": 6,
-      "lastSungAt": 20251222
+      "historyCount": 7,
+      "lastSungAt": 20260121
     },
     {
       "artist": "手嶌葵",
@@ -372,8 +372,8 @@
       "date8": 20261218,
       "rowId": "今井麻美|朝焼けのスターマイン|歌枠|https://www.youtube.com/watch?v=HxDjfVjVTRI&t=4803s",
       "historyRef": "history/5c74cfd4ad96.json",
-      "historyCount": 5,
-      "lastSungAt": 20251206
+      "historyCount": 6,
+      "lastSungAt": 20260107
     },
     {
       "artist": "崎山蒼志",

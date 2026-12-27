@@ -1,7 +1,7 @@
 {
   "ok": true,
   "sheet": "archive",
-  "fetchedAt": "2026-12-26T03:42:45.902Z",
+  "fetchedAt": "2026-12-27T03:15:17.481Z",
   "rows": [
     {
       "artist": "ツミキ",
@@ -12884,6 +12884,16 @@
       "historyKey": "ヨルシカ|雨とカプチーノ"
     },
     {
+      "artist": "今井麻美",
+      "title": "朝焼けのスターマイン",
+      "kind": "歌枠",
+      "dText": "20260107 【#歌枠】初見歓迎🌟今年初歌枠💖楽しく歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=8-1dncS5ut4&t=4743s",
+      "date8": 20260107,
+      "rowId": "今井麻美|朝焼けのスターマイン|歌枠|https://www.youtube.com/watch?v=8-1dncS5ut4&t=4743s",
+      "historyKey": "今井麻美|朝焼けのスターマイン"
+    },
+    {
       "artist": "松任谷由実",
       "title": "やさしさに包まれたなら",
       "kind": "歌枠",
@@ -13604,6 +13614,16 @@
       "historyKey": "maisondes|ヨワネハキ"
     },
     {
+      "artist": "MISIA",
+      "title": "Everything",
+      "kind": "歌枠",
+      "dText": "20260121 【#歌枠 昼の部】初見歓迎🌟午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=mdeFS8kgFcM&t=3344s",
+      "date8": 20260121,
+      "rowId": "misia|everything|歌枠|https://www.youtube.com/watch?v=mdeFS8kgFcM&t=3344s",
+      "historyKey": "misia|everything"
+    },
+    {
       "artist": "ツミキ",
       "title": "フォニイ",
       "kind": "歌枠",
@@ -13632,6 +13652,16 @@
       "date8": 20260121,
       "rowId": "夏山よつぎ|ころしちゃった!|歌枠|https://www.youtube.com/watch?v=mdeFS8kgFcM&t=1628s",
       "historyKey": "夏山よつぎ|ころしちゃった！"
+    },
+    {
+      "artist": "広瀬香美",
+      "title": "Promise",
+      "kind": "歌枠",
+      "dText": "20260121 【#歌枠 昼の部】初見歓迎🌟午後からのんびり歌います⚛️🌐花彩音_3kHz かさねさんきろへるつ 【#新人vtuber】",
+      "dUrl": "https://www.youtube.com/watch?v=mdeFS8kgFcM&t=5809s",
+      "date8": 20260121,
+      "rowId": "広瀬香美|promise|歌枠|https://www.youtube.com/watch?v=mdeFS8kgFcM&t=5809s",
+      "historyKey": "広瀬香美|promise"
     },
     {
       "artist": "日食なつこ",
@@ -20114,6 +20144,6 @@
       "historyKey": "akino|創聖のアクエリオン"
     }
   ],
-  "total": 2011,
-  "matched": 2011
+  "total": 2014,
+  "matched": 2014
 }
