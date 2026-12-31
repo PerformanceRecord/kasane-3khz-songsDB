@@ -1,10 +1,10 @@
 {
-  "cursorDate8": 0,
-  "cursorKey": "",
+  "cursorDate8": 20250928,
+  "cursorKey": "kai|さよならプリンセス|歌枠|https://www.youtube.com/watch?v=UDWvFZJeP60&t=2277s",
   "batchSize": 288,
-  "wrapped": true,
+  "wrapped": false,
   "cycle": 26,
   "lastCycleCompletedAt": "2026-12-30T03:59:56.971Z",
-  "lastCollisionCount": 43,
-  "updatedAt": "2026-12-30T03:59:56.971Z"
+  "lastCollisionCount": 288,
+  "updatedAt": "2026-12-31T04:10:54.280Z"
 }
